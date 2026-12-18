@@ -244,6 +244,61 @@ const DOG_SVGS = {
       <ellipse cx="48" cy="48" rx="4.5" ry="3.2" fill="#211612"/>
       <path d="M 43 54 Q 48 58 53 54" fill="none" stroke="#211612" stroke-width="2" stroke-linecap="round"/>
     </svg>
+  `,
+  // Itthoni család (Családom) - 1. Szürke-fekete foltos csivava
+  csivi_foltos: `
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
+      <!-- Tiny body -->
+      <ellipse cx="50" cy="76" rx="18" ry="15" fill="#9aa0a6" stroke="#4f5459" stroke-width="1.8"/>
+      <ellipse cx="58" cy="76" rx="6" ry="5" fill="#222529"/>
+      <ellipse cx="50" cy="79" rx="9" ry="8" fill="#d8dde0"/>
+      <!-- Red tiny festive collar -->
+      <rect x="38" y="61" width="24" height="5" rx="2.5" fill="#b8293b"/>
+      <!-- Signature huge Chihuahua ears -->
+      <polygon points="34,42 12,14 44,30" fill="#8f959c" stroke="#4f5459" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="66,42 88,14 56,30" fill="#8f959c" stroke="#4f5459" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="32,38 19,21 41,31" fill="#e6b8c2"/>
+      <polygon points="68,38 81,21 59,31" fill="#e6b8c2"/>
+      <!-- Apple head with grey-black merle spots -->
+      <circle cx="50" cy="45" r="20" fill="#a8aeb5" stroke="#4f5459" stroke-width="1.8"/>
+      <ellipse cx="38" cy="39" rx="7" ry="6" fill="#232629"/>
+      <circle cx="62" cy="48" r="5.5" fill="#2b2f33"/>
+      <circle cx="53" cy="31" r="4" fill="#3a3f45"/>
+      <!-- Cute muzzle -->
+      <ellipse cx="50" cy="52" rx="8.5" ry="6.5" fill="#e6eaed"/>
+      <!-- Big round Chihuahua eyes -->
+      <circle cx="41" cy="44" r="4.2" fill="#181615"/>
+      <circle cx="59" cy="44" r="4.2" fill="#181615"/>
+      <circle cx="39.8" cy="42.5" r="1.4" fill="#fff"/>
+      <circle cx="57.8" cy="42.5" r="1.4" fill="#fff"/>
+      <ellipse cx="50" cy="50" rx="3.4" ry="2.4" fill="#181615"/>
+      <path d="M 46.5 54.5 Q 50 57.5 53.5 54.5" fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  `,
+  // Itthoni család (Családom) - 2. Zsemle-barna csivava
+  csivi_zsemle: `
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
+      <!-- Tiny body -->
+      <ellipse cx="50" cy="76" rx="18" ry="15" fill="#d9a566" stroke="#9e6d34" stroke-width="1.8"/>
+      <ellipse cx="50" cy="79" rx="10" ry="8" fill="#f7e7cc"/>
+      <!-- Pine green tiny festive collar -->
+      <rect x="38" y="61" width="24" height="5" rx="2.5" fill="#1b5e42"/>
+      <!-- Signature huge Chihuahua ears -->
+      <polygon points="34,42 12,14 44,30" fill="#cfa063" stroke="#9e6d34" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="66,42 88,14 56,30" fill="#cfa063" stroke="#9e6d34" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="32,38 19,21 41,31" fill="#f0c4c8"/>
+      <polygon points="68,38 81,21 59,31" fill="#f0c4c8"/>
+      <!-- Warm biscuit-brown apple head -->
+      <circle cx="50" cy="45" r="20" fill="#dfb074" stroke="#9e6d34" stroke-width="1.8"/>
+      <ellipse cx="50" cy="52" rx="8.5" ry="6.5" fill="#f7e7cc"/>
+      <!-- Big round Chihuahua eyes -->
+      <circle cx="41" cy="44" r="4.2" fill="#1f140e"/>
+      <circle cx="59" cy="44" r="4.2" fill="#1f140e"/>
+      <circle cx="39.8" cy="42.5" r="1.4" fill="#fff"/>
+      <circle cx="57.8" cy="42.5" r="1.4" fill="#fff"/>
+      <ellipse cx="50" cy="50" rx="3.4" ry="2.4" fill="#2b1910"/>
+      <path d="M 46.5 54.5 Q 50 57.5 53.5 54.5" fill="none" stroke="#3b2316" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
   `
 };
 
@@ -344,6 +399,15 @@ function getGameConfig() {
       bonusDogs: ['bichon', 'azsiai_kutya'],
       title: 'Karácsonyi Süti- & Kutyus-Kapó',
       desc: 'Koppints a hulló sütikre (+1 pont), a Bichon és a nagy ázsiai kutyus pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
+      icon: '🐾🍪'
+    };
+  }
+  if (fn === 'családom' || fn.includes('otthon') || fn.includes('anya')) {
+    return {
+      enabled: true,
+      bonusDogs: ['csivi_foltos', 'csivi_zsemle'],
+      title: 'Karácsonyi Süti- & Csivi-Kapó',
+      desc: 'Koppints a hulló sütikre (+1 pont), a két kis csivi (foltos és zsemle) pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
       icon: '🐾🍪'
     };
   }
