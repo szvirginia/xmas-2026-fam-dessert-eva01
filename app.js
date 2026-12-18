@@ -615,7 +615,6 @@ function renderRatingCards() {
     banner.textContent = 'Deluxe válogatás: zserbó- és sportszeletgolyó, fehér és étcsokis bark, valamint ganache-os thumbprint. Hűtve tárolandó.';
   }
 
-  const vibes = state.mode === 'gyerek' ? VIBE_OPTIONS_KIDS : VIBE_OPTIONS_CLASSIC;
   const visible = BOX_COOKIES.filter(c => c.box === state.activeBox);
 
   container.innerHTML = visible.map(c => {
@@ -627,10 +626,6 @@ function renderRatingCards() {
     const promptText = c.rating > 0
       ? `${c.rating} / 5 csillag ✓`
       : (state.mode === 'gyerek' ? 'Hány csillagot adsz? Koppints!' : 'Értékelés — válassz csillagot (1–5):');
-
-    const vibesHtml = vibes.map(v =>
-      `<span class="vibe-tag ${c.vibe === v ? 'selected' : ''}" data-id="${c.id}" data-vibe="${v}">${v}</span>`
-    ).join('');
 
     return `
       <div class="cookie-rate-card">
@@ -644,7 +639,6 @@ function renderRatingCards() {
         <div class="cookie-card-controls">
           <div class="rate-prompt ${c.rating > 0 ? 'rated' : ''}">${promptText}</div>
           <div class="stars-row">${starsHtml}</div>
-          <div class="vibe-tags">${vibesHtml}</div>
         </div>
       </div>
     `;
@@ -655,16 +649,6 @@ function renderRatingCards() {
       const item = BOX_COOKIES.find(c => c.id === btn.dataset.id);
       if (item) {
         item.rating = parseInt(btn.dataset.val, 10);
-        renderRatingCards();
-      }
-    });
-  });
-
-  container.querySelectorAll('.vibe-tag').forEach(tag => {
-    tag.addEventListener('click', () => {
-      const item = BOX_COOKIES.find(c => c.id === tag.dataset.id);
-      if (item) {
-        item.vibe = tag.dataset.vibe;
         renderRatingCards();
       }
     });
