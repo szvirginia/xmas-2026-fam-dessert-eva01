@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Karácsonyi Süteményes Válogatás • 2026</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- html2canvas & jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- Confetti (for Kids & celebration) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="mode-classic">
+  <!-- Snowfall (subtle in classic, playful in kids, hidden in senior) -->
+  <div id="snow-container" aria-hidden="true"></div>
+
+  <!-- Compact Test Bar (can be hidden in production via ?demo=0) -->
+  <div class="demo-bar" id="demo-bar">
+    <div class="demo-row">
+      <input type="text" id="demo-family-input" value="Kovács" placeholder="Családnév..." aria-label="Családnév" />
+      <button id="demo-family-btn" type="button">OK</button>
+    </div>
+    <div class="demo-row mode-switcher">
+      <button type="button" class="mode-btn active" data-mode="classic">Elegáns</button>
+      <button type="button" class="mode-btn" data-mode="senior">Mamaék</button>
+      <button type="button" class="mode-btn" data-mode="gyerek">Gyerekes</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW A: SENIOR / MAMAÉK (EGYOLDALAS, NAGYBETŰS, ALOLDAL NÉLKÜL)
+       ========================================================= -->
+  <main id="senior-single-page" class="senior-container hidden">
+    <header class="senior-header">
+      <div class="senior-kicker">KARÁCSONY • 2026</div>
+      <h1>Boldog Karácsonyt,<br><span class="senior-family-name">Mamaék</span>!</h1>
+      <p class="senior-intro">
+        Szeretettel készítettem nektek ezt a két süteményes dobozt. Alább láthatjátok, melyik süti micsoda — ha valamelyik nagyon ízlett, nyugodtan jelöljétek be!
+      </p>
+      <div class="senior-notice">
+        <strong>Fontos tárolási tipp:</strong> A <strong>Deluxe dobozt</strong> (golyók, csokik, krémes keksz) érdemes <strong>hűtőben</strong> tartani. A Traditional doboz szobahőmérsékleten is tökéletes.
+      </div>
+    </header>
+
+    <section class="senior-box-section">
+      <h2 class="senior-box-heading">Traditional Doboz <span>(14 darab)</span></h2>
+      <div id="senior-list-traditional" class="senior-cookie-list"></div>
+    </section>
+
+    <section class="senior-box-section">
+      <h2 class="senior-box-heading">Deluxe Doboz <span>(10 darab • hűtve tárolandó)</span></h2>
+      <div id="senior-list-deluxe" class="senior-cookie-list"></div>
+    </section>
+
+    <section class="senior-wish-box">
+      <h2>Üzenet vagy jövő évi kívánság</h2>
+      <p>Ha van kedvetek, írjátok meg, melyikből süssek jövőre dupla adagot!</p>
+      <textarea id="senior-comment" rows="3" placeholder="Pl. A diós bejgli és a zserbógolyó volt a legfinomabb..."></textarea>
+      <button type="button" class="senior-save-btn" id="senior-save-btn">
+        Emléklap mentése a telefonra
+      </button>
+      <p class="senior-allergen-note">
+        Allergének: glutén, tej, tojás, dió, mák, pisztácia, mandula.
+      </p>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       VIEW B: CLASSIC (ELEGÁNS) & GYEREKES (JÁTÉKOS) MULTI-STEP
+       ========================================================= -->
+  <main id="standard-app" class="app-container">
+    <!-- Header -->
+    <header class="hero-header">
+      <div class="badge" id="hero-badge">ÜNNEPI SÜTEMÉNYVÁLOGATÁS • 2026</div>
+      <h1 id="hero-title">Boldog Karácsonyt,<br><span class="highlight-family" id="family-name-display">Kovács</span> Család</h1>
+      <p class="subtitle" id="hero-subtitle">
+        Két kézzel készült válogatás — Traditional és Deluxe — vár rátok. Kóstoljátok végig a süteményeket, értékeljétek a kedvenceiteket, majd tervezzétek meg saját 2027-es receptúrátokat.
+      </p>
+
+      <!-- Collapsible Allergen & Storage Info -->
+      <div class="info-bar">
+        <button type="button" class="btn-info-pill" id="toggle-info-btn">
+          Tárolás &amp; Allergének
+        </button>
+      </div>
+      <div id="box-info-panel" class="info-panel hidden">
+        <div class="info-col">
+          <h4>Tárolási javaslat</h4>
+          <p><strong>Deluxe doboz:</strong> a csokiganache és a tejes sportszeletgolyó miatt <strong>hűtőben tárolandó</strong>.<br>
+          <strong>Traditional doboz:</strong> zárt dobozban, hűvös, száraz helyen (a habcsók érzékeny a párára).</p>
+        </div>
+        <div class="info-col">
+          <h4>Allergének</h4>
+          <p>Glutén, tej (vaj, tejszín), tojás, diófélék (dió, pisztácia, mandula), mák.</p>
+        </div>
+      </div>
+
+      <!-- Mobile-friendly Stepper -->
+      <nav class="stepper" aria-label="Lépések">
+        <button type="button" class="step active" data-step="1">
+          <span class="step-num">1</span>
+          <span class="step-txt" id="step-label-1">Kóstolás</span>
+        </button>
+        <div class="step-line"></div>
+        <button type="button" class="step kids-only-flex" data-step="game" id="step-btn-game">
+          <span class="step-num">🎮</span>
+          <span class="step-txt">Játék</span>
+        </button>
+        <div class="step-line kids-only-block"></div>
+        <button type="button" class="step" data-step="2">
+          <span class="step-num" id="step-num-2">2</span>
+          <span class="step-txt" id="step-label-2">Kreáció</span>
+        </button>
+        <div class="step-line"></div>
+        <button type="button" class="step" data-step="3">
+          <span class="step-num" id="step-num-3">3</span>
+          <span class="step-txt" id="step-label-3">Oklevél</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- STEP 1: TASTING & RATING -->
+    <section id="step-1" class="step-section active">
+      <div class="section-intro">
+        <h2 id="s1-title">A két doboz kóstolása</h2>
+        <p id="s1-desc">Válasszatok dobozt, és értékeljétek a süteményeket.</p>
+      </div>
+
+      <!-- Segmented Box Tabs -->
+      <div class="box-tabs">
+        <button type="button" class="box-tab active" data-box="traditional">
+          <span class="tab-title">Traditional</span>
+          <span class="tab-sub">4 féle • 14 db</span>
+        </button>
+        <button type="button" class="box-tab" data-box="deluxe">
+          <span class="tab-title">Deluxe</span>
+          <span class="tab-sub">5 féle • 10 db</span>
+        </button>
+      </div>
+
+      <div class="box-banner" id="box-banner-text"></div>
+
+      <div class="cookies-grid" id="cookies-rating-list"></div>
+
+      <div class="favorite-box">
+        <label for="overall-comment" id="comment-label">Kóstolói jegyzet / üzenet a készítőnek:</label>
+        <textarea id="overall-comment" rows="2" placeholder="Melyik sütemény fogyott el elsőként?"></textarea>
+      </div>
+
+      <div class="actions-row">
+        <button class="btn btn-primary btn-full" id="to-next-after-1-btn" type="button">
+          Tovább a saját kreációhoz
+        </button>
+      </div>
+    </section>
+
+    <!-- KIDS ONLY STEP: MINI-GAME (MANÓ SÜTI-KAPÓ) -->
+    <section id="step-game" class="step-section">
+      <div class="section-intro">
+        <h2>🎮 Manó Süti-Kapó Játék!</h2>
+        <p>Koppints a hulló karácsonyi sütikre, mielőtt leesnek! De vigyázz: a zöld brokkolira ne nyomj! 🥦</p>
+      </div>
+
+      <div class="game-card">
+        <div class="game-hud">
+          <div class="hud-pill">⭐ Pont: <strong id="game-score">0</strong></div>
+          <div class="hud-pill">⏱️ Idő: <strong id="game-time">20</strong> mp</div>
+        </div>
+
+        <div class="game-arena" id="game-arena">
+          <div class="game-overlay" id="game-overlay">
+            <div class="game-overlay-emoji">🎅🍪</div>
+            <h3 id="game-overlay-title">Készen álltok?</h3>
+            <p id="game-overlay-desc">20 másodperced van minél több sütit elkapni!</p>
+            <button type="button" class="btn btn-gold" id="start-game-btn">Játék Indítása! ▶️</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-row split">
+        <button class="btn btn-ghost" id="back-from-game-btn" type="button">← Vissza</button>
+        <button class="btn btn-primary" id="to-step-2-from-game-btn" type="button">Süti-Tervező! 🎨</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: COOKIE CREATOR -->
+    <section id="step-2" class="step-section">
+      <div class="section-intro">
+        <h2 id="s2-title">Saját 2027-es Receptúra</h2>
+        <p id="s2-desc">Állítsátok össze a <strong class="family-inline">Kovács</strong> család egyedi ünnepi süteményét.</p>
+      </div>
+
+      <div class="builder-layout">
+        <!-- Sticky compact preview on mobile -->
+        <div class="preview-card">
+          <div class="preview-badge" id="preview-badge-text">Látványterv</div>
+          <div class="cookie-stage" id="live-cookie-stage"></div>
+          <div class="cookie-name-preview" id="live-cookie-title"></div>
+          <div class="cookie-specs-preview" id="live-cookie-specs"></div>
+        </div>
+
+        <div class="controls-card">
+          <div class="control-group">
+            <label class="control-label">1. Forma</label>
+            <div class="options-pills" id="opt-shape"></div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">2. Tészta / Alap</label>
+            <div class="options-pills" id="opt-dough"></div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">3. Bevonat / Máz</label>
+            <div class="options-pills" id="opt-icing"></div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">4. Díszítés</label>
+            <div class="options-pills" id="opt-topping"></div>
+          </div>
+
+          <!-- Kids-only Face & Hat -->
+          <div class="control-group kids-only-block" id="group-face">
+            <label class="control-label">5. Cuki arc a sütire! 🤪</label>
+            <div class="options-pills" id="opt-face"></div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" id="secret-label">5. Családi összetevő</label>
+            <select id="secret-select" class="custom-select">
+              <option value="Ünnepi nyugalom és egy csésze forró tea">Ünnepi nyugalom és egy csésze forró tea</option>
+              <option value="Egy csipetnyi a család kedvenc idei emlékeiből">Egy csipetnyi a család kedvenc idei emlékeiből</option>
+              <option value="Bőkezű adag közös nevetés a karácsonyfa mellett">Bőkezű adag közös nevetés a karácsonyfa mellett</option>
+              <option value="Titkos manópor és extra csillogás">Titkos manópor és extra csillogás</option>
+              <option value="custom">Saját megfogalmazás...</option>
+            </select>
+            <input type="text" id="secret-custom-input" class="custom-input hidden" placeholder="Írjátok be a saját összetevőtöket..." />
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" id="name-label">6. A sütemény elnevezése</label>
+            <div class="name-input-row">
+              <input type="text" id="cookie-custom-name" class="custom-input" value="A Kovács Család Ünnepi Válogatása" />
+              <button type="button" class="btn btn-secondary btn-small" id="random-name-btn">Ötlet</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-row split">
+        <button class="btn btn-ghost" id="back-to-1-btn" type="button">← Vissza</button>
+        <button class="btn btn-primary" id="to-step-3-btn" type="button">Oklevél elkészítése</button>
+      </div>
+    </section>
+
+    <!-- STEP 3: CERTIFICATE & EXPORT -->
+    <section id="step-3" class="step-section">
+      <div class="section-intro">
+        <h2 id="s3-title">Elkészült az oklevél</h2>
+        <p id="s3-desc">Mentsétek le PDF-ként vagy képként a telefonotokra.</p>
+      </div>
+
+      <div class="certificate-actions-top">
+        <button class="btn btn-gold btn-full" id="download-pdf-btn" type="button">
+          Letöltés PDF formátumban
+        </button>
+        <button class="btn btn-secondary btn-full" id="download-png-btn" type="button">
+          Mentés képként (PNG)
+        </button>
+      </div>
+
+      <!-- Mobile-responsive scaled preview of the certificate -->
+      <div class="cert-preview-scale-box" id="cert-preview-scale-box">
+        <div id="certificate-node" class="certificate-paper">
+          <div class="cert-border-outer">
+            <div class="cert-border-inner">
+              <div class="cert-corner tl">✦</div>
+              <div class="cert-corner tr">✦</div>
+              <div class="cert-corner bl">✦</div>
+              <div class="cert-corner br">✦</div>
+
+              <div class="cert-header">
+                <div class="cert-kicker" id="cert-kicker">KARÁCSONYI SÜTEMÉNYVÁLOGATÁS • 2026</div>
+                <h2 class="cert-title" id="cert-title">Kóstolói Oklevél &amp; Receptúra</h2>
+                <p class="cert-subtitle">Kiállítva a</p>
+                <div class="cert-family-name" id="cert-family">Kovács Család</div>
+                <p class="cert-desc" id="cert-desc">részére a 2026-os Traditional és Deluxe karácsonyi válogatás zsűrizéséért, valamint saját ünnepi receptúrájuk megalkotásáért.</p>
+              </div>
+
+              <div class="cert-main-grid">
+                <div class="cert-cookie-box">
+                  <div class="cert-svg-holder" id="cert-svg-container"></div>
+                  <div class="cert-cookie-title" id="cert-cookie-name"></div>
+                  <div class="cert-game-badge hidden" id="cert-game-badge"></div>
+                </div>
+
+                <div class="cert-details-box">
+                  <div class="cert-block">
+                    <h4>A Családi Kreáció</h4>
+                    <ul class="cert-recipe-list" id="cert-recipe-list"></ul>
+                  </div>
+
+                  <div class="cert-block">
+                    <h4>A 2026-os Kóstolás Eredménye</h4>
+                    <div class="cert-jury-winner" id="cert-jury-winner"></div>
+                    <div class="cert-jury-ratings" id="cert-jury-ratings"></div>
+                    <div class="cert-jury-quote" id="cert-jury-quote"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cert-footer">
+                <div class="cert-footer-col">
+                  <div class="cert-line">2026. Karácsony</div>
+                  <div class="cert-label">Dátum</div>
+                </div>
+                <div class="cert-seal">
+                  <div class="seal-inner">
+                    <span id="seal-top">KÉZZEL KÉSZÜLT</span>
+                    <strong id="seal-mid">VÁLOGATÁS</strong>
+                    <span>2026</span>
+                  </div>
+                </div>
+                <div class="cert-footer-col">
+                  <div class="cert-line signature-font">Szeretettel</div>
+                  <div class="cert-label">Kibocsátó</div>
+                </div>
+              </div>
+
+              <div class="cert-voucher" id="cert-voucher">
+                Küldjétek át ezt az oklevelet, és jövő karácsonykor esélyetek van rá, hogy a saját receptúrátok is bekerüljön a dobozba.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button class="btn btn-ghost" id="back-to-2-btn" type="button">← Módosítok a kreáción</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
