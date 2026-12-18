@@ -107,11 +107,11 @@
           <span class="step-txt" id="step-label-1">Kóstolás</span>
         </button>
         <div class="step-line"></div>
-        <button type="button" class="step kids-only-flex" data-step="game" id="step-btn-game">
-          <span class="step-num">🎮</span>
+        <button type="button" class="step game-step-flex" data-step="game" id="step-btn-game">
+          <span class="step-num" id="step-num-game">2</span>
           <span class="step-txt">Játék</span>
         </button>
-        <div class="step-line kids-only-block"></div>
+        <div class="step-line game-step-line"></div>
         <button type="button" class="step" data-step="2">
           <span class="step-num" id="step-num-2">2</span>
           <span class="step-txt" id="step-label-2">Kreáció</span>
@@ -159,32 +159,38 @@
       </div>
     </section>
 
-    <!-- KIDS ONLY STEP: MINI-GAME (MANÓ SÜTI-KAPÓ) -->
+    <!-- MINI-GAME STEP (Kids, Móniék, Apaék) -->
     <section id="step-game" class="step-section">
       <div class="section-intro">
-        <h2>🎮 Manó Süti-Kapó Játék!</h2>
-        <p>Koppints a hulló karácsonyi sütikre, mielőtt leesnek! De vigyázz: a zöld brokkolira ne nyomj! 🥦</p>
+        <h2 id="game-section-title">Süti-Kapó Minijáték</h2>
+        <p id="game-section-desc">Koppints a hulló sütikre, mielőtt leesnek! A brokkolira ne nyomj! 🥦</p>
       </div>
 
       <div class="game-card">
+        <div class="game-difficulty-row" id="game-difficulty-row">
+          <button type="button" class="diff-btn" data-diff="lassu">Lassú</button>
+          <button type="button" class="diff-btn active" data-diff="kozepes">Közepes</button>
+          <button type="button" class="diff-btn" data-diff="gyors">Gyors</button>
+        </div>
+
         <div class="game-hud">
-          <div class="hud-pill">⭐ Pont: <strong id="game-score">0</strong></div>
-          <div class="hud-pill">⏱️ Idő: <strong id="game-time">20</strong> mp</div>
+          <div class="hud-pill">Pont: <strong id="game-score">0</strong></div>
+          <div class="hud-pill">Idő: <strong id="game-time">20</strong> mp</div>
         </div>
 
         <div class="game-arena" id="game-arena">
           <div class="game-overlay" id="game-overlay">
-            <div class="game-overlay-emoji">🎅🍪</div>
+            <div class="game-overlay-emoji" id="game-overlay-icon">🍪</div>
             <h3 id="game-overlay-title">Készen álltok?</h3>
-            <p id="game-overlay-desc">20 másodperced van minél több sütit elkapni!</p>
-            <button type="button" class="btn btn-gold" id="start-game-btn">Játék Indítása! ▶️</button>
+            <p id="game-overlay-desc">Válassz sebességet fenn, és kapj el minél több sütit 20 másodperc alatt!</p>
+            <button type="button" class="btn btn-gold" id="start-game-btn">Játék indítása</button>
           </div>
         </div>
       </div>
 
       <div class="actions-row split">
         <button class="btn btn-ghost" id="back-from-game-btn" type="button">← Vissza</button>
-        <button class="btn btn-primary" id="to-step-2-from-game-btn" type="button">Süti-Tervező! 🎨</button>
+        <button class="btn btn-primary" id="to-step-2-from-game-btn" type="button">Tovább a kreációhoz →</button>
       </div>
     </section>
 

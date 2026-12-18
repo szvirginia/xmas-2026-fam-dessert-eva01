@@ -5,7 +5,7 @@
 const COOKIE_SVGS = {
   // 1. Klasszikus Linzer (scalloped golden cookie + ruby jam star center + powdered sugar)
   linzer: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <circle cx="50" cy="52" r="38" fill="#c9934c"/>
       <g fill="#e5b874" stroke="#b8813b" stroke-width="2">
         <circle cx="50" cy="18" r="10"/><circle cx="72" cy="26" r="10"/>
@@ -28,7 +28,7 @@ const COOKIE_SVGS = {
 
   // 2. Mini Bejgli falatka (marbled golden pillow-roll with filling visible on the end)
   bejgli: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <path d="M 16 62 C 16 32, 42 18, 66 24 C 84 28, 90 48, 86 68 C 80 78, 52 84, 24 76 C 17 73, 16 67, 16 62 Z" fill="#a8591e" stroke="#6b340c" stroke-width="2.2"/>
       <!-- Marbled crust lines -->
       <path d="M 24 44 Q 44 30 68 34 M 28 54 Q 50 40 76 44 M 36 32 L 42 46 M 54 28 L 62 48" stroke="#f0d59c" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.72"/>
@@ -40,7 +40,7 @@ const COOKIE_SVGS = {
 
   // 3. Mézeskalács (decorated gingerbread tree/star cookie with white royal icing)
   mezeskalacs: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <rect x="43" y="75" width="14" height="14" rx="3" fill="#8f5122" stroke="#633310" stroke-width="2"/>
       <polygon points="50,12 24,42 36,42 18,64 33,64 15,78 85,78 67,64 82,64 64,42 76,42"
                fill="#a8622b" stroke="#6e3a12" stroke-width="2.5" stroke-linejoin="round"/>
@@ -57,7 +57,7 @@ const COOKIE_SVGS = {
 
   // 4. Mini Habcsók (delicate swirled meringue kiss)
   habcsok: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <ellipse cx="50" cy="78" rx="34" ry="12" fill="#e6dcc8"/>
       <path d="M 20 75 C 18 56, 36 46, 48 20 C 51 14, 54 22, 56 28 C 68 48, 82 56, 80 75 C 76 84, 24 84, 20 75 Z"
             fill="#fffdf8" stroke="#dfd3be" stroke-width="2"/>
@@ -70,7 +70,7 @@ const COOKIE_SVGS = {
 
   // 5. Zserbógolyó (dark chocolate truffle in paper cup + pistachio & raspberry specks)
   zserbo: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <!-- Mini paper liner -->
       <polygon points="22,60 78,60 70,88 30,88" fill="#8c1d2c" stroke="#5e101b" stroke-width="2"/>
       <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#69121e" stroke-width="1.5"/>
@@ -87,7 +87,7 @@ const COOKIE_SVGS = {
 
   // 6. Sportszeletgolyó (white chocolate truffle in cup + dark chocolate stripes)
   sport: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <!-- Mini paper liner -->
       <polygon points="22,60 78,60 70,88 30,88" fill="#1b4735" stroke="#102e22" stroke-width="2"/>
       <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#102e22" stroke-width="1.5"/>
@@ -102,7 +102,7 @@ const COOKIE_SVGS = {
 
   // 7. Fehér csokis bark (broken shard + pistachio, cranberry, raspberry)
   feher_bark: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <polygon points="18,32 52,16 86,30 80,76 42,86 14,68" fill="#e6d6b5"/>
       <polygon points="18,28 52,12 86,26 80,71 42,81 14,63" fill="#fcf5e3" stroke="#d9c69e" stroke-width="2" stroke-linejoin="round"/>
       <!-- Toppings -->
@@ -118,7 +118,7 @@ const COOKIE_SVGS = {
 
   // 8. Étcsokis bark (dark chocolate shard + almonds, pistachio, cranberry)
   et_bark: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <polygon points="16,28 58,15 86,36 78,80 34,85 14,60" fill="#1f0e08"/>
       <polygon points="16,24 58,11 86,32 78,75 34,80 14,55" fill="#3d1e14" stroke="#240f08" stroke-width="2" stroke-linejoin="round"/>
       <!-- Almonds, Pistachio, Cranberries -->
@@ -132,7 +132,7 @@ const COOKIE_SVGS = {
 
   // 9. Chocolate Thumbprint (golden butter cookie + glossy dark chocolate ganache center)
   thumbprint: `
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
       <circle cx="50" cy="52" r="38" fill="#c28e48"/>
       <circle cx="50" cy="49" r="37" fill="#e6ba77" stroke="#bd8840" stroke-width="2.5"/>
       <!-- Slight cookie edge texture -->
@@ -140,6 +140,109 @@ const COOKIE_SVGS = {
       <!-- Glossy dark ganache pool -->
       <circle cx="50" cy="49" r="20" fill="#2e140c" stroke="#4a2316" stroke-width="2"/>
       <path d="M 38 43 Q 44 35 55 37" fill="none" stroke="#80503e" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+    </svg>
+  `
+};
+
+// ==========================================================
+// 1B. SPECIAL FAMILY BONUS DOG SVGs (+3 EXTRA PONT!)
+// ==========================================================
+const DOG_SVGS = {
+  // Móniék - 1. Fekete-cser tacskó
+  tacsko1: `
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <!-- Tail -->
+      <path d="M 80 56 Q 92 48 90 38" fill="none" stroke="#241c1a" stroke-width="5" stroke-linecap="round"/>
+      <!-- Short legs -->
+      <rect x="34" y="68" width="9" height="16" rx="4" fill="#c98544"/>
+      <rect x="64" y="68" width="9" height="16" rx="4" fill="#c98544"/>
+      <!-- Long dachshund body -->
+      <rect x="26" y="48" width="56" height="24" rx="12" fill="#241c1a"/>
+      <ellipse cx="42" cy="64" rx="12" ry="6" fill="#c98544"/>
+      <!-- Red festive collar -->
+      <rect x="26" y="47" width="8" height="18" rx="3" fill="#b8293b"/>
+      <!-- Head & snout -->
+      <ellipse cx="26" cy="42" rx="14" ry="12" fill="#241c1a"/>
+      <ellipse cx="14" cy="45" rx="9" ry="6" fill="#c98544"/>
+      <circle cx="8" cy="43" r="3" fill="#111"/>
+      <!-- Floppy ear -->
+      <ellipse cx="32" cy="48" rx="7" ry="13" fill="#171211" transform="rotate(-10 32 48)"/>
+      <!-- Eye & tan brow -->
+      <circle cx="22" cy="39" r="2.5" fill="#fff"/>
+      <circle cx="22" cy="39" r="1.4" fill="#111"/>
+      <ellipse cx="22" cy="34" rx="3" ry="1.5" fill="#c98544"/>
+    </svg>
+  `,
+  // Móniék - 2. Barna/vörös tacskó
+  tacsko2: `
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 80 56 Q 92 46 88 36" fill="none" stroke="#9e4d24" stroke-width="5" stroke-linecap="round"/>
+      <rect x="34" y="68" width="9" height="16" rx="4" fill="#823b18"/>
+      <rect x="64" y="68" width="9" height="16" rx="4" fill="#823b18"/>
+      <rect x="26" y="48" width="56" height="24" rx="12" fill="#a85428"/>
+      <rect x="26" y="47" width="8" height="18" rx="3" fill="#1b5e42"/>
+      <ellipse cx="26" cy="42" rx="14" ry="12" fill="#a85428"/>
+      <ellipse cx="14" cy="45" rx="9" ry="6" fill="#bd693c"/>
+      <circle cx="8" cy="43" r="3" fill="#2b140c"/>
+      <ellipse cx="32" cy="48" rx="7" ry="13" fill="#7d3614" transform="rotate(-10 32 48)"/>
+      <circle cx="22" cy="39" r="2.5" fill="#fff"/>
+      <circle cx="22" cy="39" r="1.4" fill="#1a0d08"/>
+    </svg>
+  `,
+  // Apaék - 1. Bichon Frise (fehér, bolyhos kis felhő-kutyus)
+  bichon: `
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <!-- Fluffy cloud body -->
+      <g fill="#ffffff" stroke="#e0d6c8" stroke-width="1.8">
+        <circle cx="50" cy="68" r="20"/>
+        <circle cx="36" cy="70" r="12"/>
+        <circle cx="64" cy="70" r="12"/>
+        <!-- Fluffy round head & ears -->
+        <circle cx="30" cy="44" r="13"/>
+        <circle cx="70" cy="44" r="13"/>
+        <circle cx="50" cy="36" r="18"/>
+        <circle cx="50" cy="44" r="20" stroke="none"/>
+      </g>
+      <!-- Tiny red Christmas bow -->
+      <polygon points="50,19 41,14 41,24" fill="#b8293b"/>
+      <polygon points="50,19 59,14 59,24" fill="#b8293b"/>
+      <circle cx="50" cy="19" r="2.8" fill="#e6b85c"/>
+      <!-- Button eyes & nose -->
+      <circle cx="42" cy="42" r="3.4" fill="#1f1715"/>
+      <circle cx="58" cy="42" r="3.4" fill="#1f1715"/>
+      <circle cx="41" cy="40.8" r="1.1" fill="#fff"/>
+      <circle cx="57" cy="40.8" r="1.1" fill="#fff"/>
+      <ellipse cx="50" cy="48" rx="4" ry="3" fill="#1f1715"/>
+      <path d="M 46 53 Q 50 57 54 53" fill="none" stroke="#3d2c28" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  `,
+  // Apaék - 2. Nagytestű ázsiai kutyus (Akita / nagy bolyhos arany-krém kutyus)
+  azsiai_kutya: `
+    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <!-- Curled fluffy tail -->
+      <circle cx="76" cy="56" r="14" fill="#d48e48" stroke="#9e6128" stroke-width="2"/>
+      <circle cx="74" cy="56" r="7" fill="#faf0dc"/>
+      <!-- Sturdy body -->
+      <ellipse cx="52" cy="72" rx="28" ry="20" fill="#d48e48" stroke="#9e6128" stroke-width="2"/>
+      <ellipse cx="48" cy="75" rx="17" ry="14" fill="#faf0dc"/>
+      <!-- Upright triangular ears -->
+      <polygon points="28,36 22,12 42,26" fill="#d48e48" stroke="#9e6128" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="68,36 74,12 54,26" fill="#d48e48" stroke="#9e6128" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="29,31 26,18 37,26" fill="#f5d7b5"/>
+      <polygon points="67,31 70,18 59,26" fill="#f5d7b5"/>
+      <!-- Broad fluffy head -->
+      <ellipse cx="48" cy="44" rx="25" ry="21" fill="#d48e48" stroke="#9e6128" stroke-width="2"/>
+      <!-- Cream cheeks & muzzle -->
+      <ellipse cx="38" cy="50" rx="13" ry="10" fill="#faf0dc"/>
+      <ellipse cx="58" cy="50" rx="13" ry="10" fill="#faf0dc"/>
+      <ellipse cx="48" cy="52" rx="11" ry="8" fill="#faf0dc"/>
+      <!-- Eyes & nose -->
+      <circle cx="38" cy="41" r="3" fill="#211612"/>
+      <circle cx="58" cy="41" r="3" fill="#211612"/>
+      <circle cx="37" cy="40" r="1" fill="#fff"/>
+      <circle cx="57" cy="40" r="1" fill="#fff"/>
+      <ellipse cx="48" cy="48" rx="4.5" ry="3.2" fill="#211612"/>
+      <path d="M 43 54 Q 48 58 53 54" fill="none" stroke="#211612" stroke-width="2" stroke-linecap="round"/>
     </svg>
   `
 };
@@ -202,6 +305,12 @@ const BUILDER_OPTIONS = {
   ]
 };
 
+const GAME_DIFFICULTIES = {
+  lassu: { label: 'Lassú', spawnMs: 760, baseSpeed: 1.7, randSpeed: 1.0 },
+  kozepes: { label: 'Közepes', spawnMs: 540, baseSpeed: 2.9, randSpeed: 1.8 },
+  gyors: { label: 'Gyors', spawnMs: 360, baseSpeed: 4.5, randSpeed: 2.6 }
+};
+
 const state = {
   familyName: 'Kovács',
   mode: 'classic', // 'classic' | 'senior' | 'gyerek'
@@ -213,8 +322,42 @@ const state = {
   face: 'smile',
   secret: 'Ünnepi nyugalom és egy csésze forró tea',
   customCookieName: 'A Kovács Család Ünnepi Válogatása',
-  gameBestScore: 0
+  gameDifficulty: 'kozepes',
+  gameBestScore: 0,
+  gameBestDiff: 'Közepes'
 };
+
+function getGameConfig() {
+  const fn = state.familyName.toLowerCase();
+  if (fn.includes('járó') || fn.includes('kis-szalai') || fn.includes('móni')) {
+    return {
+      enabled: true,
+      bonusDogs: ['tacsko1', 'tacsko2'],
+      title: 'Karácsonyi Süti- & Tacskó-Kapó',
+      desc: 'Koppints a hulló sütikre (+1 pont), a 2 tacskó pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
+      icon: '🐾🍪'
+    };
+  }
+  if (fn.includes('puklér') || fn.includes('apa') || fn.includes('apuká')) {
+    return {
+      enabled: true,
+      bonusDogs: ['bichon', 'azsiai_kutya'],
+      title: 'Karácsonyi Süti- & Kutyus-Kapó',
+      desc: 'Koppints a hulló sütikre (+1 pont), a Bichon és a nagy ázsiai kutyus pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
+      icon: '🐾🍪'
+    };
+  }
+  if (state.mode === 'gyerek') {
+    return {
+      enabled: true,
+      bonusDogs: [],
+      title: '🎮 Manó Süti-Kapó Játék!',
+      desc: 'Válassz sebességet (Lassú / Közepes / Gyors), és koppints a hulló sütikre! A brokkolira ne nyomj! 🥦',
+      icon: '🎅🍪'
+    };
+  }
+  return { enabled: false, bonusDogs: [], title: '', desc: '', icon: '🍪' };
+}
 
 // ==========================================================
 // 3. INITIALIZATION & MODE SWITCHING
@@ -245,16 +388,26 @@ function initFromUrl() {
   }
 }
 
+function formatFamilyHeading(name) {
+  const lower = name.toLowerCase();
+  if (lower.includes('család') || lower === 'családom') {
+    return `<span class="highlight-family" id="family-name-display">${name}</span>`;
+  }
+  return `<span class="highlight-family" id="family-name-display">${name}</span> Család`;
+}
+
 function setFamilyName(name) {
   state.familyName = name;
-  document.getElementById('family-name-display').textContent = name;
+  const disp = document.getElementById('family-name-display');
+  if (disp) disp.textContent = name;
   document.querySelectorAll('.family-inline, .senior-family-name').forEach(el => {
     el.textContent = name;
   });
   const nameInput = document.getElementById('cookie-custom-name');
+  const isCsaladom = name.toLowerCase() === 'családom';
   nameInput.value = state.mode === 'gyerek'
     ? `A ${name} Család Manó-Sütije`
-    : `A ${name} Család Ünnepi Kreációja`;
+    : (isCsaladom ? `A Családom Ünnepi Kreációja` : `A ${name} Család Ünnepi Kreációja`);
   state.customCookieName = nameInput.value;
   updateLiveCookiePreview();
 }
@@ -284,11 +437,20 @@ function applyMode(mode) {
   seniorView.classList.add('hidden');
   standardView.classList.remove('hidden');
 
+  const gameCfg = getGameConfig();
+  document.body.classList.toggle('has-game', gameCfg.enabled);
+  if (gameCfg.enabled) {
+    document.getElementById('game-section-title').textContent = gameCfg.title;
+    document.getElementById('game-section-desc').textContent = gameCfg.desc;
+    document.getElementById('game-overlay-icon').textContent = gameCfg.icon;
+  }
+
   if (mode === 'gyerek') {
     document.getElementById('hero-badge').textContent = '🎅 MANÓ SÜTIMŰHELY & JÁTÉK • 2026';
-    document.getElementById('hero-title').innerHTML = `Sziasztok,<br><span class="highlight-family" id="family-name-display">${state.familyName}</span> Család! 🎄`;
+    document.getElementById('hero-title').innerHTML = `Sziasztok,<br>${formatFamilyHeading(state.familyName)}! 🎄`;
     document.getElementById('hero-subtitle').textContent = 'Két titkos süteményes doboz érkezett a Manóktól! Kóstoljátok meg őket, játsszatok egyet a Süti-Kapóval, és tervezzetek saját Manó-Sütit!';
     document.getElementById('step-label-1').textContent = 'Kóstoló';
+    document.getElementById('step-num-game').textContent = '🎮';
     document.getElementById('step-num-2').textContent = '3';
     document.getElementById('step-label-2').textContent = 'Tervező';
     document.getElementById('step-num-3').textContent = '4';
@@ -296,6 +458,7 @@ function applyMode(mode) {
     document.getElementById('s1-title').textContent = '1. Manó Süti-Kóstoló! 🍪⭐';
     document.getElementById('s1-desc').textContent = 'Kóstoljátok meg mindkét dobozt, és adjatok csillagokat!';
     document.getElementById('to-next-after-1-btn').textContent = 'Irány a Süti-Kapó Játék! 🎮';
+    document.getElementById('to-step-2-from-game-btn').textContent = 'Süti-Tervező! 🎨';
     document.getElementById('s2-title').textContent = '3. Tervezz saját Manó-Sütit! 🎨';
     document.getElementById('secret-label').textContent = '6. Titkos varázs-összetevő ✨';
     document.getElementById('name-label').textContent = '7. Mi legyen a Manó-sütitek neve?';
@@ -307,16 +470,18 @@ function applyMode(mode) {
   } else {
     // Classic Elegant
     document.getElementById('hero-badge').textContent = 'ÜNNEPI SÜTEMÉNYVÁLOGATÁS • 2026';
-    document.getElementById('hero-title').innerHTML = `Boldog Karácsonyt,<br><span class="highlight-family" id="family-name-display">${state.familyName}</span> Család`;
+    document.getElementById('hero-title').innerHTML = `Boldog Karácsonyt,<br>${formatFamilyHeading(state.familyName)}`;
     document.getElementById('hero-subtitle').textContent = 'Két kézzel készült válogatás — Traditional és Deluxe — vár rátok. Kóstoljátok végig a süteményeket, értékeljétek a kedvenceiteket, majd tervezzétek meg saját 2027-es receptúrátokat.';
     document.getElementById('step-label-1').textContent = 'Kóstolás';
-    document.getElementById('step-num-2').textContent = '2';
+    document.getElementById('step-num-game').textContent = '2';
+    document.getElementById('step-num-2').textContent = gameCfg.enabled ? '3' : '2';
     document.getElementById('step-label-2').textContent = 'Kreáció';
-    document.getElementById('step-num-3').textContent = '3';
+    document.getElementById('step-num-3').textContent = gameCfg.enabled ? '4' : '3';
     document.getElementById('step-label-3').textContent = 'Oklevél';
     document.getElementById('s1-title').textContent = 'A két doboz kóstolása';
     document.getElementById('s1-desc').textContent = 'Válasszatok dobozt, és értékeljétek a süteményeket.';
-    document.getElementById('to-next-after-1-btn').textContent = 'Tovább a saját kreációhoz →';
+    document.getElementById('to-next-after-1-btn').textContent = gameCfg.enabled ? 'Tovább a minijátékhoz →' : 'Tovább a saját kreációhoz →';
+    document.getElementById('to-step-2-from-game-btn').textContent = 'Tovább a kreációhoz →';
     document.getElementById('s2-title').textContent = 'Saját 2027-es Receptúra';
     document.getElementById('secret-label').textContent = '5. Családi összetevő';
     document.getElementById('name-label').textContent = '6. A sütemény elnevezése';
@@ -453,6 +618,9 @@ function startKidsGame() {
   overlay.classList.add('hidden');
   arena.querySelectorAll('.falling-item, .pop-score').forEach(el => el.remove());
 
+  const diff = GAME_DIFFICULTIES[state.gameDifficulty] || GAME_DIFFICULTIES.kozepes;
+  const gameCfg = getGameConfig();
+
   currentScore = 0;
   timeLeft = 20;
   document.getElementById('game-score').textContent = '0';
@@ -466,12 +634,20 @@ function startKidsGame() {
   gameSpawnId = setInterval(() => {
     const item = document.createElement('div');
     item.className = 'falling-item';
-    const isBad = Math.random() < 0.2; // 20% broccoli
-    const maxLeft = Math.max(20, arena.clientWidth - 68);
+    const roll = Math.random();
+    const isBad = roll < 0.18;
+    const isBonusDog = !isBad && gameCfg.bonusDogs.length > 0 && roll < 0.38; // 20% chance for family bonus dog!
+
+    const maxLeft = Math.max(20, arena.clientWidth - 70);
     item.style.left = `${Math.floor(Math.random() * maxLeft)}px`;
 
     if (isBad) {
       item.textContent = '🥦';
+    } else if (isBonusDog) {
+      const dogKey = gameCfg.bonusDogs[Math.floor(Math.random() * gameCfg.bonusDogs.length)];
+      item.innerHTML = DOG_SVGS[dogKey];
+      item.style.width = '68px';
+      item.style.height = '68px';
     } else {
       const key = cookieKeys[Math.floor(Math.random() * cookieKeys.length)];
       item.innerHTML = COOKIE_SVGS[key];
@@ -479,8 +655,8 @@ function startKidsGame() {
 
     arena.appendChild(item);
 
-    let y = -60;
-    const speed = 2.6 + Math.random() * 2.2;
+    let y = -64;
+    const speed = diff.baseSpeed + Math.random() * diff.randSpeed + (isBonusDog ? 0.45 : 0);
     const fallStep = () => {
       if (!item.parentNode) return;
       y += speed;
@@ -497,12 +673,15 @@ function startKidsGame() {
       e.preventDefault();
       if (!item.parentNode) return;
       const pop = document.createElement('div');
-      pop.className = `pop-score ${isBad ? 'bad' : ''}`;
+      pop.className = `pop-score ${isBad ? 'bad' : (isBonusDog ? 'bonus' : '')}`;
       pop.style.left = item.style.left;
       pop.style.top = item.style.top;
       if (isBad) {
         currentScore = Math.max(0, currentScore - 2);
         pop.textContent = '-2 🥦';
+      } else if (isBonusDog) {
+        currentScore += 3;
+        pop.textContent = '+3 🐾';
       } else {
         currentScore += 1;
         pop.textContent = '+1 🍪';
@@ -514,7 +693,7 @@ function startKidsGame() {
     };
 
     item.addEventListener('pointerdown', catchHandler);
-  }, 580);
+  }, diff.spawnMs);
 
   gameTimerId = setInterval(() => {
     timeLeft -= 1;
@@ -532,11 +711,15 @@ function stopKidsGame(finished) {
   arena.querySelectorAll('.falling-item').forEach(el => el.remove());
 
   if (finished) {
-    state.gameBestScore = Math.max(state.gameBestScore, currentScore);
+    const diffLabel = (GAME_DIFFICULTIES[state.gameDifficulty] || GAME_DIFFICULTIES.kozepes).label;
+    if (currentScore >= state.gameBestScore) {
+      state.gameBestScore = currentScore;
+      state.gameBestDiff = diffLabel;
+    }
     const overlay = document.getElementById('game-overlay');
-    document.getElementById('game-overlay-title').textContent = `Szuper! ${currentScore} sütit kaptál el!`;
-    document.getElementById('game-overlay-desc').textContent = `A rekordod (${state.gameBestScore} pont) rákerül a Kis Manó-Cukrász Okleveledre is!`;
-    document.getElementById('start-game-btn').textContent = 'Játszom még egyszer! 🔄';
+    document.getElementById('game-overlay-title').textContent = `Szuper! ${currentScore} pont (${diffLabel})`;
+    document.getElementById('game-overlay-desc').textContent = `Rekord: ${state.gameBestScore} pont (${state.gameBestDiff}) — rákerül az Okleveledre is! Próbáld ki más sebességen is!`;
+    document.getElementById('start-game-btn').textContent = 'Új menet';
     overlay.classList.remove('hidden');
     if (typeof confetti === 'function') {
       confetti({ particleCount: 90, spread: 70, origin: { y: 0.6 } });
@@ -689,13 +872,16 @@ function updateLiveCookiePreview() {
 // ==========================================================
 
 function populateCertificate() {
-  document.getElementById('cert-family').textContent = `${state.familyName} Család`;
+  const lower = state.familyName.toLowerCase();
+  document.getElementById('cert-family').textContent = (lower.includes('család') || lower === 'családom')
+    ? state.familyName
+    : `${state.familyName} Család`;
   document.getElementById('cert-svg-container').innerHTML = generateCookieSVG();
   document.getElementById('cert-cookie-name').textContent = `„${state.customCookieName}”`;
 
   const gameBadge = document.getElementById('cert-game-badge');
-  if (state.mode === 'gyerek' && state.gameBestScore > 0) {
-    gameBadge.textContent = `🎮 Süti-Kapó Rekord: ${state.gameBestScore} pont`;
+  if (getGameConfig().enabled && state.gameBestScore > 0) {
+    gameBadge.textContent = `Játék Rekord: ${state.gameBestScore} pont (${state.gameBestDiff})`;
     gameBadge.classList.remove('hidden');
   } else {
     gameBadge.classList.add('hidden');
@@ -796,8 +982,7 @@ function bindEvents() {
     const val = document.getElementById('demo-family-input').value.trim();
     if (val) {
       setFamilyName(val);
-      if (state.mode === 'senior') renderSeniorPage();
-      if (document.getElementById('step-3').classList.contains('active')) populateCertificate();
+      applyMode(state.mode);
     }
   });
 
@@ -824,15 +1009,22 @@ function bindEvents() {
   });
 
   document.getElementById('to-next-after-1-btn').addEventListener('click', () => {
-    goToStep(state.mode === 'gyerek' ? 'game' : '2');
+    goToStep(getGameConfig().enabled ? 'game' : '2');
   });
   document.getElementById('back-from-game-btn').addEventListener('click', () => goToStep('1'));
   document.getElementById('to-step-2-from-game-btn').addEventListener('click', () => goToStep('2'));
-  document.getElementById('back-to-1-btn').addEventListener('click', () => goToStep(state.mode === 'gyerek' ? 'game' : '1'));
+  document.getElementById('back-to-1-btn').addEventListener('click', () => goToStep(getGameConfig().enabled ? 'game' : '1'));
   document.getElementById('to-step-3-btn').addEventListener('click', () => goToStep('3'));
   document.getElementById('back-to-2-btn').addEventListener('click', () => goToStep('2'));
 
-  // Kids game start
+  // Game difficulty buttons & start
+  document.querySelectorAll('.diff-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.diff-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.gameDifficulty = btn.dataset.diff;
+    });
+  });
   document.getElementById('start-game-btn').addEventListener('click', startKidsGame);
 
   // Secret ingredient & cookie name
