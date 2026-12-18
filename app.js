@@ -5,7 +5,7 @@
 const COOKIE_SVGS = {
   // 1. Klasszikus Linzer (scalloped golden cookie + ruby jam star center + powdered sugar)
   linzer: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <circle cx="50" cy="52" r="38" fill="#c9934c"/>
       <g fill="#e5b874" stroke="#b8813b" stroke-width="2">
         <circle cx="50" cy="18" r="10"/><circle cx="72" cy="26" r="10"/>
@@ -28,7 +28,7 @@ const COOKIE_SVGS = {
 
   // 2. Mini Bejgli falatka (marbled golden pillow-roll with filling visible on the end)
   bejgli: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <path d="M 16 62 C 16 32, 42 18, 66 24 C 84 28, 90 48, 86 68 C 80 78, 52 84, 24 76 C 17 73, 16 67, 16 62 Z" fill="#a8591e" stroke="#6b340c" stroke-width="2.2"/>
       <!-- Marbled crust lines -->
       <path d="M 24 44 Q 44 30 68 34 M 28 54 Q 50 40 76 44 M 36 32 L 42 46 M 54 28 L 62 48" stroke="#f0d59c" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.72"/>
@@ -40,7 +40,7 @@ const COOKIE_SVGS = {
 
   // 3. Mézeskalács (decorated gingerbread tree/star cookie with white royal icing)
   mezeskalacs: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <rect x="43" y="75" width="14" height="14" rx="3" fill="#8f5122" stroke="#633310" stroke-width="2"/>
       <polygon points="50,12 24,42 36,42 18,64 33,64 15,78 85,78 67,64 82,64 64,42 76,42"
                fill="#a8622b" stroke="#6e3a12" stroke-width="2.5" stroke-linejoin="round"/>
@@ -57,7 +57,7 @@ const COOKIE_SVGS = {
 
   // 4. Mini Habcsók (delicate swirled meringue kiss)
   habcsok: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <ellipse cx="50" cy="78" rx="34" ry="12" fill="#e6dcc8"/>
       <path d="M 20 75 C 18 56, 36 46, 48 20 C 51 14, 54 22, 56 28 C 68 48, 82 56, 80 75 C 76 84, 24 84, 20 75 Z"
             fill="#fffdf8" stroke="#dfd3be" stroke-width="2"/>
@@ -70,7 +70,7 @@ const COOKIE_SVGS = {
 
   // 5. Zserbógolyó (dark chocolate truffle in paper cup + pistachio & raspberry specks)
   zserbo: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Mini paper liner -->
       <polygon points="22,60 78,60 70,88 30,88" fill="#8c1d2c" stroke="#5e101b" stroke-width="2"/>
       <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#69121e" stroke-width="1.5"/>
@@ -87,7 +87,7 @@ const COOKIE_SVGS = {
 
   // 6. Sportszeletgolyó (white chocolate truffle in cup + dark chocolate stripes)
   sport: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Mini paper liner -->
       <polygon points="22,60 78,60 70,88 30,88" fill="#1b4735" stroke="#102e22" stroke-width="2"/>
       <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#102e22" stroke-width="1.5"/>
@@ -102,7 +102,7 @@ const COOKIE_SVGS = {
 
   // 7. Fehér csokis bark (broken shard + pistachio, cranberry, raspberry)
   feher_bark: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <polygon points="18,32 52,16 86,30 80,76 42,86 14,68" fill="#e6d6b5"/>
       <polygon points="18,28 52,12 86,26 80,71 42,81 14,63" fill="#fcf5e3" stroke="#d9c69e" stroke-width="2" stroke-linejoin="round"/>
       <!-- Toppings -->
@@ -118,7 +118,7 @@ const COOKIE_SVGS = {
 
   // 8. Étcsokis bark (dark chocolate shard + almonds, pistachio, cranberry)
   et_bark: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <polygon points="16,28 58,15 86,36 78,80 34,85 14,60" fill="#1f0e08"/>
       <polygon points="16,24 58,11 86,32 78,75 34,80 14,55" fill="#3d1e14" stroke="#240f08" stroke-width="2" stroke-linejoin="round"/>
       <!-- Almonds, Pistachio, Cranberries -->
@@ -132,7 +132,7 @@ const COOKIE_SVGS = {
 
   // 9. Chocolate Thumbprint (golden butter cookie + glossy dark chocolate ganache center)
   thumbprint: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <circle cx="50" cy="52" r="38" fill="#c28e48"/>
       <circle cx="50" cy="49" r="37" fill="#e6ba77" stroke="#bd8840" stroke-width="2.5"/>
       <!-- Slight cookie edge texture -->
@@ -150,7 +150,7 @@ const COOKIE_SVGS = {
 const DOG_SVGS = {
   // Móniék - 1. Fekete-cser tacskó
   tacsko1: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Tail -->
       <path d="M 80 56 Q 92 48 90 38" fill="none" stroke="#241c1a" stroke-width="5" stroke-linecap="round"/>
       <!-- Short legs -->
@@ -175,7 +175,7 @@ const DOG_SVGS = {
   `,
   // Móniék - 2. Barna/vörös tacskó
   tacsko2: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <path d="M 80 56 Q 92 46 88 36" fill="none" stroke="#9e4d24" stroke-width="5" stroke-linecap="round"/>
       <rect x="34" y="68" width="9" height="16" rx="4" fill="#823b18"/>
       <rect x="64" y="68" width="9" height="16" rx="4" fill="#823b18"/>
@@ -191,7 +191,7 @@ const DOG_SVGS = {
   `,
   // Apaék - 1. Bichon Frise (fehér, bolyhos kis felhő-kutyus)
   bichon: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Fluffy cloud body -->
       <g fill="#ffffff" stroke="#e0d6c8" stroke-width="1.8">
         <circle cx="50" cy="68" r="20"/>
@@ -218,7 +218,7 @@ const DOG_SVGS = {
   `,
   // Apaék - 2. Nagytestű ázsiai kutyus (Akita / nagy bolyhos arany-krém kutyus)
   azsiai_kutya: `
-    <svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Curled fluffy tail -->
       <circle cx="76" cy="56" r="14" fill="#d48e48" stroke="#9e6128" stroke-width="2"/>
       <circle cx="74" cy="56" r="7" fill="#faf0dc"/>
@@ -253,16 +253,16 @@ const DOG_SVGS = {
 
 const BOX_COOKIES = [
   // TRADITIONAL DOBOZ
-  { id: 'linzer', box: 'traditional', qty: '4 db', name: 'Klasszikus Linzer', desc: 'Omlós vajas-citromhéjas linzerkarika barack- vagy málnalekvárral, porcukorral.', rating: 5, vibe: 'Klasszikus kedvenc', seniorLiked: false },
-  { id: 'bejgli', box: 'traditional', qty: '4 szelet', name: 'Mini Bejgli Válogatás', desc: 'Mákos, diós és rumos gesztenyés mini bejgliszeletek vegyesen.', rating: 5, vibe: 'Elsőként fogyott el', seniorLiked: false },
-  { id: 'mezeskalacs', box: 'traditional', qty: '2 db', name: 'Mézeskalács', desc: 'Fűszeres, illatos, kézzel díszített karácsonyi mézeskalács.', rating: 5, vibe: 'Kiemelkedő', seniorLiked: false },
-  { id: 'habcsok', box: 'traditional', qty: '4 db', name: 'Mini Habcsók', desc: 'Könnyű, roppanós vaníliás-citromos habrózsák.', rating: 4, vibe: 'Igazi különlegesség', seniorLiked: false },
+  { id: 'linzer', box: 'traditional', name: 'Klasszikus Linzer', desc: 'Omlós vajas-citromhéjas linzerkarika barack- vagy málnalekvárral, porcukorral.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'bejgli', box: 'traditional', name: 'Mini Bejgli Válogatás', desc: 'Mákos, diós és rumos gesztenyés mini bejgli falatkák vegyesen.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'mezeskalacs', box: 'traditional', name: 'Mézeskalács', desc: 'Fűszeres, illatos, kézzel díszített karácsonyi mézeskalács.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'habcsok', box: 'traditional', name: 'Mini Habcsók', desc: 'Könnyű, roppanós vaníliás-citromos habrózsák.', rating: 0, vibe: '', seniorLiked: false },
   // DELUXE DOBOZ
-  { id: 'zserbo', box: 'deluxe', qty: '2 db', name: 'Zserbógolyó', desc: 'Diós-baracklekváros rumos golyó étcsokoládéban, pisztáciával és málnával.', rating: 5, vibe: 'Kiemelkedő', seniorLiked: false },
-  { id: 'sport', box: 'deluxe', qty: '2 db', name: 'Sportszeletgolyó', desc: 'Kakaós-rumos kekszgolyó fehér csokoládé burokban, étcsoki csíkokkal.', rating: 5, vibe: 'Elsőként fogyott el', seniorLiked: false },
-  { id: 'feher_bark', box: 'deluxe', qty: '2 db', name: 'Fehér Csokis Bark', desc: 'Fehér csokoládé tábla pisztáciával, vörös áfonyával és liofilizált málnával.', rating: 5, vibe: 'Igazi különlegesség', seniorLiked: false },
-  { id: 'et_bark', box: 'deluxe', qty: '2 db', name: 'Étcsokis Bark', desc: 'Étcsokoládé pörkölt mandulával, pisztáciával és aszalt vörös áfonyával.', rating: 4, vibe: 'Igazi különlegesség', seniorLiked: false },
-  { id: 'thumbprint', box: 'deluxe', qty: '2 db', name: 'Chocolate Thumbprint', desc: 'Vajas-vaníliás aprósütemény selymes, tejszínes étcsokoládé ganache-zsal.', rating: 5, vibe: 'Kiemelkedő', seniorLiked: false }
+  { id: 'zserbo', box: 'deluxe', name: 'Zserbógolyó', desc: 'Diós-baracklekváros rumos golyó étcsokoládéban, pisztáciával és málnával.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'sport', box: 'deluxe', name: 'Sportszeletgolyó', desc: 'Kakaós-rumos kekszgolyó fehér csokoládé burokban, étcsoki csíkokkal.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'feher_bark', box: 'deluxe', name: 'Fehér Csokis Bark', desc: 'Fehér csokoládé tábla pisztáciával, vörös áfonyával és liofilizált málnával.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'et_bark', box: 'deluxe', name: 'Étcsokis Bark', desc: 'Étcsokoládé pörkölt mandulával, pisztáciával és aszalt vörös áfonyával.', rating: 0, vibe: '', seniorLiked: false },
+  { id: 'thumbprint', box: 'deluxe', name: 'Chocolate Thumbprint', desc: 'Vajas-vaníliás aprósütemény selymes, tejszínes étcsokoládé ganache-zsal.', rating: 0, vibe: '', seniorLiked: false }
 ];
 
 const VIBE_OPTIONS_CLASSIC = ['Kiemelkedő', 'Klasszikus kedvenc', 'Elsőként fogyott el', 'Igazi különlegesség'];
@@ -512,7 +512,6 @@ function renderSeniorPage() {
       <div class="senior-card-top">
         <div class="senior-svg-box">${COOKIE_SVGS[c.id]}</div>
         <div>
-          <span class="senior-qty">${c.qty}</span>
           <h3>${c.name}</h3>
         </div>
       </div>
@@ -547,9 +546,9 @@ function renderRatingCards() {
   const banner = document.getElementById('box-banner-text');
 
   if (state.activeBox === 'traditional') {
-    banner.textContent = 'Traditional válogatás (14 db): klasszikus linzer, mákos-diós-gesztenyés mini bejgli, fűszeres mézeskalács és mini habcsók.';
+    banner.textContent = 'Traditional válogatás: klasszikus linzer, mákos-diós-gesztenyés mini bejgli, fűszeres mézeskalács és mini habcsók.';
   } else {
-    banner.textContent = 'Deluxe válogatás (10 db): zserbó- és sportszeletgolyó, fehér és étcsokis bark, valamint ganache-os thumbprint. Hűtve tárolandó.';
+    banner.textContent = 'Deluxe válogatás: zserbó- és sportszeletgolyó, fehér és étcsokis bark, valamint ganache-os thumbprint. Hűtve tárolandó.';
   }
 
   const vibes = state.mode === 'gyerek' ? VIBE_OPTIONS_KIDS : VIBE_OPTIONS_CLASSIC;
@@ -558,8 +557,13 @@ function renderRatingCards() {
   container.innerHTML = visible.map(c => {
     let starsHtml = '';
     for (let i = 1; i <= 5; i++) {
-      starsHtml += `<button type="button" class="star-btn ${i <= c.rating ? 'active' : ''}" data-id="${c.id}" data-val="${i}">★</button>`;
+      const filled = i <= c.rating;
+      starsHtml += `<button type="button" class="star-btn ${filled ? 'active' : ''}" data-id="${c.id}" data-val="${i}" aria-label="${i} csillag">${filled ? '★' : '☆'}</button>`;
     }
+    const promptText = c.rating > 0
+      ? `${c.rating} / 5 csillag ✓`
+      : (state.mode === 'gyerek' ? 'Hány csillagot adsz? Koppints!' : 'Értékelés — válassz csillagot (1–5):');
+
     const vibesHtml = vibes.map(v =>
       `<span class="vibe-tag ${c.vibe === v ? 'selected' : ''}" data-id="${c.id}" data-vibe="${v}">${v}</span>`
     ).join('');
@@ -569,12 +573,12 @@ function renderRatingCards() {
         <div class="cookie-card-head">
           <div class="cookie-illustration">${COOKIE_SVGS[c.id]}</div>
           <div class="cookie-card-meta">
-            <span class="cookie-qty">${c.qty}</span>
             <h3>${c.name}</h3>
             <p>${c.desc}</p>
           </div>
         </div>
         <div class="cookie-card-controls">
+          <div class="rate-prompt ${c.rating > 0 ? 'rated' : ''}">${promptText}</div>
           <div class="stars-row">${starsHtml}</div>
           <div class="vibe-tags">${vibesHtml}</div>
         </div>
@@ -901,14 +905,18 @@ function populateCertificate() {
   const bestTrad = [...BOX_COOKIES.filter(c => c.box === 'traditional')].sort((a, b) => b.rating - a.rating)[0];
   const bestDel = [...BOX_COOKIES.filter(c => c.box === 'deluxe')].sort((a, b) => b.rating - a.rating)[0];
 
+  const tradText = bestTrad.rating > 0 ? `${bestTrad.name} (${bestTrad.rating}★)` : 'Még kóstolás alatt';
+  const delText = bestDel.rating > 0 ? `${bestDel.name} (${bestDel.rating}★)` : 'Még kóstolás alatt';
+
   document.getElementById('cert-jury-winner').innerHTML = `
-    Traditional kedvenc: <strong>${bestTrad.name} (${bestTrad.rating}★)</strong><br/>
-    Deluxe kedvenc: <strong>${bestDel.name} (${bestDel.rating}★)</strong>
+    Traditional kedvenc: <strong>${tradText}</strong><br/>
+    Deluxe kedvenc: <strong>${delText}</strong>
   `;
 
-  document.getElementById('cert-jury-ratings').innerHTML = BOX_COOKIES.map(c =>
-    `<span>• ${c.name}: <strong>${'★'.repeat(c.rating)}</strong></span>`
-  ).join('');
+  const ratedCookies = BOX_COOKIES.filter(c => c.rating > 0);
+  document.getElementById('cert-jury-ratings').innerHTML = ratedCookies.length > 0
+    ? ratedCookies.map(c => `<span>• ${c.name}: <strong>${'★'.repeat(c.rating)}</strong></span>`).join('')
+    : `<span>Minden sütemény kóstolásra vár.</span>`;
 
   const comment = state.mode === 'senior'
     ? document.getElementById('senior-comment').value.trim()

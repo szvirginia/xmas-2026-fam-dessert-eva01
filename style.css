@@ -584,18 +584,30 @@ body.mode-gyerek .box-tab .tab-title {
 .cookie-illustration {
   width: 74px;
   height: 74px;
+  min-width: 74px;
+  min-height: 74px;
   flex-shrink: 0;
-  background: radial-gradient(circle, rgba(248, 242, 231, 0.09) 0%, rgba(0,0,0,0.2) 100%);
+  background: radial-gradient(circle, rgba(248, 242, 231, 0.12) 0%, rgba(0,0,0,0.22) 100%);
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
 }
-.cookie-illustration svg,
-.senior-svg-box svg,
-.falling-item svg,
+.cookie-illustration svg {
+  width: 60px;
+  height: 60px;
+  display: block;
+}
+.senior-svg-box svg {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
+.falling-item svg {
+  width: 58px;
+  height: 58px;
+  display: block;
+}
 .cookie-stage svg,
 .cert-svg-holder svg {
   width: 100%;
@@ -634,23 +646,41 @@ body.mode-gyerek .cookie-rate-card h3 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
+}
+.rate-prompt {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.3px;
+}
+.rate-prompt.rated {
+  color: #8ee0a6;
 }
 .stars-row {
   display: flex;
   gap: 8px;
 }
 .star-btn {
-  background: none;
-  border: none;
-  font-size: 24px;
-  color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(200, 164, 93, 0.32);
+  border-radius: 10px;
+  font-size: 23px;
+  width: 40px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(200, 164, 93, 0.45);
   cursor: pointer;
-  padding: 2px 4px;
-  transition: transform 0.15s, color 0.15s;
+  transition: transform 0.15s, color 0.15s, background 0.15s;
 }
-.star-btn.active { color: var(--accent); }
-.star-btn:active { transform: scale(1.25); }
+.star-btn.active {
+  color: var(--accent);
+  background: rgba(200, 164, 93, 0.2);
+  border-color: var(--accent);
+}
+.star-btn:active { transform: scale(1.18); }
 
 .vibe-tags {
   display: flex;
