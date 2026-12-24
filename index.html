@@ -13,7 +13,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <!-- Confetti (for Kids & celebration) -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body class="mode-classic">
   <!-- Snowfall (subtle in classic, playful in kids, hidden in senior) -->
@@ -232,7 +232,12 @@
           </div>
 
           <div class="control-group">
-            <label class="control-label" id="secret-label">5. Családi összetevő</label>
+            <label class="control-label">5. Különleges igények <span style="font-weight:400; opacity:0.75;">(opcionális, több is jelölhető)</span></label>
+            <div class="options-pills" id="opt-dietary"></div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" id="secret-label">6. Családi összetevő</label>
             <select id="secret-select" class="custom-select">
               <option value="Ünnepi nyugalom és egy csésze forró tea">Ünnepi nyugalom és egy csésze forró tea</option>
               <option value="Egy csipetnyi a család kedvenc idei emlékeiből">Egy csipetnyi a család kedvenc idei emlékeiből</option>
@@ -347,6 +352,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

@@ -357,6 +357,13 @@ const BUILDER_OPTIONS = {
     { id: 'almond_bits', label: 'Pörkölt mandula / dió' },
     { id: 'golddust', label: 'Ehető arany' },
     { id: 'chocodrops', label: 'Csokicseppek' }
+  ],
+  dietary: [
+    { id: 'cukormentes', label: 'Cukormentes' },
+    { id: 'laktozmentes', label: 'Laktózmentes' },
+    { id: 'glutenmentes', label: 'Gluténmentes' },
+    { id: 'tejmentes', label: 'Tejmentes / Vegán' },
+    { id: 'diomentes', label: 'Dió- és magmentes' }
   ]
 };
 
@@ -374,6 +381,7 @@ const state = {
   dough: 'darkchoco',
   icing: 'white',
   topping: 'pistachio_bits',
+  dietary: [],
   secret: 'Ünnepi nyugalom és egy csésze forró tea',
   customCookieName: 'A Kovács Család Ünnepi Válogatása',
   gameDifficulty: 'kozepes',
@@ -523,8 +531,8 @@ function applyMode(mode) {
     document.getElementById('to-next-after-1-btn').textContent = 'Irány a Süti-Kapó Játék! 🎮';
     document.getElementById('to-step-2-from-game-btn').textContent = 'Sütitervező! 🍪';
     document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
-    document.getElementById('secret-label').textContent = '5. Családi összetevő ✨';
-    document.getElementById('name-label').textContent = '6. Mi legyen a sütitek neve?';
+    document.getElementById('secret-label').textContent = '6. Családi összetevő ✨';
+    document.getElementById('name-label').textContent = '7. Mi legyen a sütitek neve?';
     document.getElementById('to-step-3-btn').textContent = 'Oklevél elkészítése! 🎉';
     document.getElementById('cert-kicker').textContent = '★ KARÁCSONYI SÜTIMŰHELY • 2026 ★';
     document.getElementById('cert-title').textContent = 'Kis Cukrász Oklevél';
@@ -546,8 +554,8 @@ function applyMode(mode) {
     document.getElementById('to-next-after-1-btn').textContent = gameCfg.enabled ? 'Tovább a minijátékhoz →' : 'Tovább a sütitervezéshez →';
     document.getElementById('to-step-2-from-game-btn').textContent = 'Tovább a sütitervezéshez →';
     document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
-    document.getElementById('secret-label').textContent = '5. Családi összetevő';
-    document.getElementById('name-label').textContent = '6. A sütemény elnevezése';
+    document.getElementById('secret-label').textContent = '6. Családi összetevő';
+    document.getElementById('name-label').textContent = '7. A sütemény elnevezése';
     document.getElementById('to-step-3-btn').textContent = 'Oklevél elkészítése';
     document.getElementById('cert-kicker').textContent = 'KARÁCSONYI SÜTEMÉNYVÁLOGATÁS • 2026';
     document.getElementById('cert-title').textContent = 'Kóstolói Oklevél & Sütiterv';
@@ -797,7 +805,14 @@ function renderBuilderControls() {
   mkPills('opt-icing', BUILDER_OPTIONS.icings, 'icing', true);
   mkPills('opt-topping', BUILDER_OPTIONS.toppings, 'topping', false);
 
-  document.querySelectorAll('.pill-btn').forEach(btn => {
+  // Multi-select dietary pills
+  document.getElementById('opt-dietary').innerHTML = BUILDER_OPTIONS.dietary.map(item => `
+    <button type="button" class="pill-btn dietary-pill ${state.dietary.includes(item.id) ? 'active' : ''}" data-diet="${item.id}">
+      ${item.label}
+    </button>
+  `).join('');
+
+  document.querySelectorAll('.pill-btn:not(.dietary-pill)').forEach(btn => {
     btn.addEventListener('click', () => {
       state[btn.dataset.group] = btn.dataset.val;
       renderBuilderControls();
@@ -805,6 +820,19 @@ function renderBuilderControls() {
       stage.classList.remove('pop');
       void stage.offsetWidth;
       stage.classList.add('pop');
+      updateLiveCookiePreview();
+    });
+  });
+
+  document.querySelectorAll('.dietary-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.diet;
+      if (state.dietary.includes(id)) {
+        state.dietary = state.dietary.filter(x => x !== id);
+      } else {
+        state.dietary.push(id);
+      }
+      renderBuilderControls();
       updateLiveCookiePreview();
     });
   });
@@ -929,9 +957,17 @@ function populateCertificate() {
   const i = BUILDER_OPTIONS.icings.find(x => x.id === state.icing)?.label;
   const t = BUILDER_OPTIONS.toppings.find(x => x.id === state.topping)?.label;
 
+  const dietLabels = state.dietary
+    .map(id => BUILDER_OPTIONS.dietary.find(x => x.id === id)?.label)
+    .filter(Boolean);
+  const dietLine = dietLabels.length > 0
+    ? `<li><strong>Különleges igények:</strong> ${dietLabels.join(', ')}</li>`
+    : '';
+
   document.getElementById('cert-recipe-list').innerHTML = `
     <li><strong>Forma & Alap:</strong> ${s}, ${d} tésztából</li>
     <li><strong>Bevonat & Díszítés:</strong> ${i}, tetején ${t}</li>
+    ${dietLine}
     <li><strong>Családi összetevő:</strong> <em>${state.secret}</em></li>
   `;
 
