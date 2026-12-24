@@ -68,55 +68,54 @@ const COOKIE_SVGS = {
     </svg>
   `,
 
-  // 5. Zserbógolyó (dark chocolate truffle in paper cup + pistachio & raspberry specks)
+  // 5. Pisztáciás zserbószelet (layered slice: pastry + pistachio/jam layers + dark chocolate top + crushed pistachio)
   zserbo: `
     <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
-      <!-- Mini paper liner -->
-      <polygon points="22,60 78,60 70,88 30,88" fill="#8c1d2c" stroke="#5e101b" stroke-width="2"/>
-      <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#69121e" stroke-width="1.5"/>
-      <!-- Glossy dark chocolate sphere -->
-      <circle cx="50" cy="48" r="29" fill="#381d14" stroke="#210e08" stroke-width="2"/>
-      <path d="M 32 35 Q 40 24 54 26" fill="none" stroke="#754938" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
-      <!-- Pistachio, freeze-dried raspberry & gold -->
-      <circle cx="46" cy="27" r="3.5" fill="#82ad51"/>
-      <circle cx="55" cy="30" r="3" fill="#d92b54"/>
-      <circle cx="49" cy="34" r="2.5" fill="#e6b85c"/>
-      <circle cx="59" cy="25" r="2.5" fill="#9bc46a"/>
+      <!-- Top glossy dark chocolate glaze (perspective top face) -->
+      <polygon points="14,34 44,20 88,30 58,46" fill="#2e150d" stroke="#1a0b06" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 28 32 Q 46 25 66 30" fill="none" stroke="#6e4232" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+      <!-- Crushed pistachio on top -->
+      <ellipse cx="42" cy="30" rx="4.5" ry="2.4" fill="#82ad51" transform="rotate(-12 42 30)"/>
+      <ellipse cx="56" cy="34" rx="4" ry="2.2" fill="#9bc46a" transform="rotate(15 56 34)"/>
+      <circle cx="49" cy="36" r="2.2" fill="#6b963d"/>
+      <circle cx="64" cy="29" r="2" fill="#82ad51"/>
+      <!-- Front layered face -->
+      <polygon points="14,34 58,46 58,82 14,70" fill="#e3bc78" stroke="#8f632b" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Apricot & pistachio filling layers on front -->
+      <polygon points="14,44 58,56 58,61 14,49" fill="#d97a26"/>
+      <polygon points="14,53 58,65 58,70 14,58" fill="#7aa649"/>
+      <polygon points="14,62 58,74 58,78 14,66" fill="#d97a26"/>
+      <!-- Right side layered face -->
+      <polygon points="58,46 88,30 88,66 58,82" fill="#cf9f55" stroke="#8f632b" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="58,56 88,40 88,45 58,61" fill="#bf6417"/>
+      <polygon points="58,65 88,49 88,54 58,70" fill="#658c38"/>
+      <polygon points="58,74 88,58 88,62 58,78" fill="#bf6417"/>
+      <!-- Chocolate drip edge -->
+      <polygon points="14,34 58,46 58,50 14,38" fill="#2e150d"/>
+      <polygon points="58,46 88,30 88,34 58,50" fill="#240f08"/>
     </svg>
   `,
 
-  // 6. Sportszeletgolyó (white chocolate truffle in cup + dark chocolate stripes)
+  // 6. Sportszeletgolyó fehér csokoládéval és málnával
   sport: `
     <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <!-- Mini paper liner -->
       <polygon points="22,60 78,60 70,88 30,88" fill="#1b4735" stroke="#102e22" stroke-width="2"/>
       <path d="M 34 60 L 38 88 M 46 60 L 48 88 M 58 60 L 56 88 M 68 60 L 64 88" stroke="#102e22" stroke-width="1.5"/>
       <!-- White chocolate ball -->
-      <circle cx="50" cy="48" r="29" fill="#f7eed8" stroke="#d9caa8" stroke-width="2"/>
-      <!-- Dark chocolate drizzle stripes -->
-      <path d="M 27 36 Q 50 28 73 38" fill="none" stroke="#3b1e12" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M 23 48 Q 50 40 77 50" fill="none" stroke="#3b1e12" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M 28 60 Q 50 53 72 61" fill="none" stroke="#3b1e12" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="50" cy="48" r="29" fill="#faf2df" stroke="#d9caa8" stroke-width="2"/>
+      <path d="M 30 38 Q 38 25 54 26" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <!-- Freeze-dried raspberry crumbles on top -->
+      <circle cx="44" cy="27" r="4.2" fill="#c71c47"/>
+      <circle cx="55" cy="29" r="3.8" fill="#e03660"/>
+      <circle cx="49" cy="35" r="3.4" fill="#b3153c"/>
+      <circle cx="38" cy="34" r="2.6" fill="#d92b54"/>
+      <circle cx="60" cy="35" r="2.8" fill="#c71c47"/>
+      <circle cx="51" cy="24" r="2.4" fill="#eb4971"/>
     </svg>
   `,
 
-  // 7. Fehér csokis bark (broken shard + pistachio, cranberry, raspberry)
-  feher_bark: `
-    <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="18,32 52,16 86,30 80,76 42,86 14,68" fill="#e6d6b5"/>
-      <polygon points="18,28 52,12 86,26 80,71 42,81 14,63" fill="#fcf5e3" stroke="#d9c69e" stroke-width="2" stroke-linejoin="round"/>
-      <!-- Toppings -->
-      <ellipse cx="40" cy="36" rx="7" ry="4.5" fill="#7ba84a" transform="rotate(-25 40 36)"/>
-      <ellipse cx="64" cy="44" rx="7" ry="4.5" fill="#8ab858" transform="rotate(20 64 44)"/>
-      <circle cx="54" cy="28" r="5" fill="#8c1932"/>
-      <circle cx="34" cy="58" r="5.5" fill="#9e1b38"/>
-      <circle cx="60" cy="63" r="4.5" fill="#d92b54"/>
-      <circle cx="48" cy="50" r="3" fill="#e6456c"/>
-      <circle cx="71" cy="32" r="2.5" fill="#d92b54"/>
-    </svg>
-  `,
-
-  // 8. Étcsokis bark (dark chocolate shard + almonds, pistachio, cranberry)
+  // 7. Étcsokis bark (dark chocolate shard + almonds, pistachio, cranberry)
   et_bark: `
     <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
       <polygon points="16,28 58,15 86,36 78,80 34,85 14,60" fill="#1f0e08"/>
@@ -130,16 +129,27 @@ const COOKIE_SVGS = {
     </svg>
   `,
 
-  // 9. Chocolate Thumbprint (golden butter cookie + glossy dark chocolate ganache center)
+  // 8. Csokis Thumbprint (cocoa cookie base + cinnamon sugar edge + dark chocolate ganache + pistachio sprinkles)
   thumbprint: `
     <svg viewBox="0 0 100 100" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="50" cy="52" r="38" fill="#c28e48"/>
-      <circle cx="50" cy="49" r="37" fill="#e6ba77" stroke="#bd8840" stroke-width="2.5"/>
-      <!-- Slight cookie edge texture -->
-      <circle cx="50" cy="49" r="31" fill="none" stroke="#d4a157" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <!-- Cocoa cookie base -->
+      <circle cx="50" cy="52" r="38" fill="#3b1f15"/>
+      <circle cx="50" cy="49" r="37" fill="#593224" stroke="#3b1f15" stroke-width="2.5"/>
+      <!-- Cinnamon sugar sparkle dusting around rim -->
+      <g fill="#e6c39c" opacity="0.85">
+        <circle cx="24" cy="38" r="1.7"/><circle cx="32" cy="24" r="1.5"/>
+        <circle cx="54" cy="18" r="1.8"/><circle cx="72" cy="28" r="1.6"/>
+        <circle cx="78" cy="50" r="1.7"/><circle cx="69" cy="70" r="1.6"/>
+        <circle cx="46" cy="78" r="1.8"/><circle cx="25" cy="64" r="1.5"/>
+      </g>
       <!-- Glossy dark ganache pool -->
-      <circle cx="50" cy="49" r="20" fill="#2e140c" stroke="#4a2316" stroke-width="2"/>
-      <path d="M 38 43 Q 44 35 55 37" fill="none" stroke="#80503e" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+      <circle cx="50" cy="49" r="21" fill="#210d07" stroke="#3b1c12" stroke-width="2"/>
+      <path d="M 38 43 Q 44 35 55 37" fill="none" stroke="#6e4232" stroke-width="2.8" stroke-linecap="round" opacity="0.65"/>
+      <!-- Crushed pistachio topping -->
+      <ellipse cx="45" cy="46" rx="4.2" ry="2.6" fill="#82ad51" transform="rotate(-18 45 46)"/>
+      <ellipse cx="56" cy="52" rx="4" ry="2.4" fill="#9bc46a" transform="rotate(22 56 52)"/>
+      <circle cx="53" cy="42" r="2.6" fill="#6b963d"/>
+      <circle cx="46" cy="56" r="2.4" fill="#82ad51"/>
     </svg>
   `
 };
@@ -307,56 +317,46 @@ const DOG_SVGS = {
 // ==========================================================
 
 const BOX_COOKIES = [
-  // TRADITIONAL DOBOZ
-  { id: 'linzer', box: 'traditional', name: 'Klasszikus Linzer', desc: 'Omlós vajas-citromhéjas linzerkarika barack- vagy málnalekvárral, porcukorral.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'bejgli', box: 'traditional', name: 'Mini Bejgli Válogatás', desc: 'Mákos, diós és rumos gesztenyés mini bejgli falatkák vegyesen.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'mezeskalacs', box: 'traditional', name: 'Mézeskalács', desc: 'Fűszeres, illatos, kézzel díszített karácsonyi mézeskalács.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'habcsok', box: 'traditional', name: 'Mini Habcsók', desc: 'Könnyű, roppanós vaníliás-citromos habrózsák.', rating: 0, vibe: '', seniorLiked: false },
-  // DELUXE DOBOZ
-  { id: 'zserbo', box: 'deluxe', name: 'Zserbógolyó', desc: 'Diós-baracklekváros rumos golyó étcsokoládéban, pisztáciával és málnával.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'sport', box: 'deluxe', name: 'Sportszeletgolyó', desc: 'Kakaós-rumos kekszgolyó fehér csokoládé burokban, étcsoki csíkokkal.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'feher_bark', box: 'deluxe', name: 'Fehér Csokis Bark', desc: 'Fehér csokoládé tábla pisztáciával, vörös áfonyával és liofilizált málnával.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'et_bark', box: 'deluxe', name: 'Étcsokis Bark', desc: 'Étcsokoládé pörkölt mandulával, pisztáciával és aszalt vörös áfonyával.', rating: 0, vibe: '', seniorLiked: false },
-  { id: 'thumbprint', box: 'deluxe', name: 'Chocolate Thumbprint', desc: 'Vajas-vaníliás aprósütemény selymes, tejszínes étcsokoládé ganache-zsal.', rating: 0, vibe: '', seniorLiked: false }
+  // HAGYOMÁNYOS DOBOZ
+  { id: 'linzer', box: 'traditional', name: 'Klasszikus Linzer', desc: 'Omlós vajas-citromhéjas linzerkarika barack- vagy málnalekvárral, porcukorral.', rating: 0, seniorLiked: false },
+  { id: 'bejgli', box: 'traditional', name: 'Mini Bejgli Válogatás', desc: 'Mákos, diós és rumos gesztenyés mini bejgli falatkák vegyesen.', rating: 0, seniorLiked: false },
+  { id: 'mezeskalacs', box: 'traditional', name: 'Mézeskalács', desc: 'Fűszeres, illatos, kézzel díszített karácsonyi mézeskalács.', rating: 0, seniorLiked: false },
+  { id: 'habcsok', box: 'traditional', name: 'Mini Habcsók', desc: 'Könnyű, roppanós vaníliás-citromos habrózsák.', rating: 0, seniorLiked: false },
+  // MODERN DOBOZ
+  { id: 'zserbo', box: 'deluxe', name: 'Pisztáciás Zserbószelet', desc: 'Réteges, omlós pisztáciás-baracklekváros zserbószelet étcsokoládé mázzal és pisztáciával.', rating: 0, seniorLiked: false },
+  { id: 'sport', box: 'deluxe', name: 'Sportszeletgolyó', desc: 'Kakaós-rumos kekszgolyó fehér csokoládéval bevonva, liofilizált málnával.', rating: 0, seniorLiked: false },
+  { id: 'et_bark', box: 'deluxe', name: 'Étcsokis Bark', desc: 'Étcsokoládé tábla pörkölt mandulával, pisztáciával és aszalt vörös áfonyával.', rating: 0, seniorLiked: false },
+  { id: 'thumbprint', box: 'deluxe', name: 'Csokis Thumbprint', desc: 'Kakaós alapú keksz fahéjas cukorban, étcsoki ganache töltelékkel és pisztácia szórással.', rating: 0, seniorLiked: false }
 ];
-
-const VIBE_OPTIONS_CLASSIC = ['Kiemelkedő', 'Klasszikus kedvenc', 'Elsőként fogyott el', 'Igazi különlegesség'];
-const VIBE_OPTIONS_KIDS = ['Szuper finom! 😋', 'Elsőként elfogyott! ⚡', 'Manó-kedvenc! 🎅', 'Még egyet kérek! 🌟'];
 
 const BUILDER_OPTIONS = {
   shapes: [
-    { id: 'star', label: 'Csillag' },
-    { id: 'tree', label: 'Fenyő' },
-    { id: 'heart', label: 'Szív' },
-    { id: 'round', label: 'Linzer / Kosárka' },
-    { id: 'ginger', label: 'Mézi Figura' }
+    { id: 'keksz', label: 'Omlós keksz / Linzer' },
+    { id: 'golyo', label: 'Csokigolyó / Trüffel' },
+    { id: 'szelet', label: 'Réteges szelet' },
+    { id: 'kosarka', label: 'Töltött keksz / Thumbprint' },
+    { id: 'csillag', label: 'Karácsonyi csillag' }
   ],
   doughs: [
-    { id: 'gingerbread', label: 'Fűszeres Mézes', color: '#a8622b', border: '#6e3a12' },
-    { id: 'darkchoco', label: 'Étcsokoládés', color: '#3d1e14', border: '#210e08' },
+    { id: 'darkchoco', label: 'Kakaós-csokis', color: '#4d291d', border: '#2b140c' },
+    { id: 'vanilla', label: 'Vajas-vaníliás', color: '#e3be78', border: '#b38942' },
     { id: 'pistachio', label: 'Pisztáciás', color: '#82a858', border: '#547332' },
-    { id: 'redvelvet', label: 'Bordó Velvet', color: '#8f1d2c', border: '#5c0e18' },
-    { id: 'vanilla', label: 'Vajas Vaníliás', color: '#e3be78', border: '#b38942' }
+    { id: 'gingerbread', label: 'Fűszeres mézes', color: '#a8622b', border: '#6e3a12' },
+    { id: 'walnut', label: 'Diós-mákos', color: '#8c694a', border: '#593f28' }
   ],
   icings: [
-    { id: 'white', label: 'Fehér Cukormáz', color: '#faf6ee' },
-    { id: 'gold', label: 'Sóskaramell', color: '#d99b3d' },
-    { id: 'raspberry', label: 'Málnás-Ruby', color: '#c73a5e' },
-    { id: 'matcha', label: 'Pisztáciakrém', color: '#5c9463' },
-    { id: 'none', label: 'Máz nélkül', color: 'transparent' }
+    { id: 'darkganache', label: 'Étcsoki máz / ganache', color: '#2b130b' },
+    { id: 'white', label: 'Fehér csoki', color: '#faf2df' },
+    { id: 'raspberry', label: 'Málnalekvár / Ruby', color: '#c7264e' },
+    { id: 'pistachiocream', label: 'Pisztáciakrém', color: '#6c9c4a' },
+    { id: 'cinnamon', label: 'Fahéjas porcukor', color: '#e8d5b7' }
   ],
   toppings: [
-    { id: 'golddust', label: 'Ehető Arany' },
-    { id: 'freezeberry', label: 'Liofilizált Málna' },
-    { id: 'chocodrops', label: 'Étcsoki Cseppek' },
-    { id: 'sprinkles', label: 'Színes Cukorgyöngy' },
-    { id: 'marshmallows', label: 'Mini Pillecukor' }
-  ],
-  faces: [
-    { id: 'smile', label: '😊 Mosolygós' },
-    { id: 'star_eyes', label: '🤩 Csillagszemű' },
-    { id: 'wink', label: '😜 Kacsintós' },
-    { id: 'none', label: 'Arc nélkül' }
+    { id: 'pistachio_bits', label: 'Aprított pisztácia' },
+    { id: 'freezeberry', label: 'Liofilizált málna' },
+    { id: 'almond_bits', label: 'Pörkölt mandula / dió' },
+    { id: 'golddust', label: 'Ehető arany' },
+    { id: 'chocodrops', label: 'Csokicseppek' }
   ]
 };
 
@@ -370,11 +370,10 @@ const state = {
   familyName: 'Kovács',
   mode: 'classic', // 'classic' | 'senior' | 'gyerek'
   activeBox: 'traditional',
-  shape: 'star',
-  dough: 'gingerbread',
+  shape: 'keksz',
+  dough: 'darkchoco',
   icing: 'white',
-  topping: 'golddust',
-  face: 'smile',
+  topping: 'pistachio_bits',
   secret: 'Ünnepi nyugalom és egy csésze forró tea',
   customCookieName: 'A Kovács Család Ünnepi Válogatása',
   gameDifficulty: 'kozepes',
@@ -512,46 +511,46 @@ function applyMode(mode) {
   if (mode === 'gyerek') {
     document.getElementById('hero-badge').textContent = '🎅 MANÓ SÜTIMŰHELY & JÁTÉK • 2026';
     document.getElementById('hero-title').innerHTML = `Sziasztok,<br>${formatFamilyHeading(state.familyName)}! 🎄`;
-    document.getElementById('hero-subtitle').textContent = 'Két titkos süteményes doboz érkezett a Manóktól! Kóstoljátok meg őket, játsszatok egyet a Süti-Kapóval, és tervezzetek saját Manó-Sütit!';
+    document.getElementById('hero-subtitle').textContent = 'Két süteményes doboz (Hagyományos és Modern) érkezett! Kóstoljátok meg őket, játsszatok a Süti-Kapóval, és tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!';
     document.getElementById('step-label-1').textContent = 'Kóstoló';
     document.getElementById('step-num-game').textContent = '🎮';
     document.getElementById('step-num-2').textContent = '3';
-    document.getElementById('step-label-2').textContent = 'Tervező';
+    document.getElementById('step-label-2').textContent = 'Sütitervező';
     document.getElementById('step-num-3').textContent = '4';
     document.getElementById('step-label-3').textContent = 'Oklevél';
-    document.getElementById('s1-title').textContent = '1. Manó Süti-Kóstoló! 🍪⭐';
-    document.getElementById('s1-desc').textContent = 'Kóstoljátok meg mindkét dobozt, és adjatok csillagokat!';
+    document.getElementById('s1-title').textContent = '1. Süti-Kóstoló! 🍪⭐';
+    document.getElementById('s1-desc').textContent = 'Kóstoljátok meg a Hagyományos és a Modern dobozt, és adjatok csillagokat!';
     document.getElementById('to-next-after-1-btn').textContent = 'Irány a Süti-Kapó Játék! 🎮';
-    document.getElementById('to-step-2-from-game-btn').textContent = 'Süti-Tervező! 🎨';
-    document.getElementById('s2-title').textContent = '3. Tervezz saját Manó-Sütit! 🎨';
-    document.getElementById('secret-label').textContent = '6. Titkos varázs-összetevő ✨';
-    document.getElementById('name-label').textContent = '7. Mi legyen a Manó-sütitek neve?';
-    document.getElementById('to-step-3-btn').textContent = 'Süssük ki az Oklevelet! 🎉';
-    document.getElementById('cert-kicker').textContent = '★ ÉSZAKI-SARKI MANÓ SÜTIMŰHELY • 2026 ★';
-    document.getElementById('cert-title').textContent = 'Kis Manó-Cukrász Oklevél';
+    document.getElementById('to-step-2-from-game-btn').textContent = 'Sütitervező! 🍪';
+    document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
+    document.getElementById('secret-label').textContent = '5. Családi összetevő ✨';
+    document.getElementById('name-label').textContent = '6. Mi legyen a sütitek neve?';
+    document.getElementById('to-step-3-btn').textContent = 'Oklevél elkészítése! 🎉';
+    document.getElementById('cert-kicker').textContent = '★ KARÁCSONYI SÜTIMŰHELY • 2026 ★';
+    document.getElementById('cert-title').textContent = 'Kis Cukrász Oklevél';
     document.getElementById('seal-top').textContent = 'SZUPER';
-    document.getElementById('seal-mid').textContent = 'MANÓ-SÉF';
+    document.getElementById('seal-mid').textContent = 'KIS SÉF';
   } else {
     // Classic Elegant
     document.getElementById('hero-badge').textContent = 'ÜNNEPI SÜTEMÉNYVÁLOGATÁS • 2026';
     document.getElementById('hero-title').innerHTML = `Boldog Karácsonyt,<br>${formatFamilyHeading(state.familyName)}`;
-    document.getElementById('hero-subtitle').textContent = 'Két kézzel készült válogatás — Traditional és Deluxe — vár rátok. Kóstoljátok végig a süteményeket, értékeljétek a kedvenceiteket, majd tervezzétek meg saját 2027-es receptúrátokat.';
+    document.getElementById('hero-subtitle').textContent = 'Két kézzel készült válogatás — Hagyományos és Modern doboz — vár rátok. Kóstoljátok végig a süteményeket, pontozzátok őket, majd tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!';
     document.getElementById('step-label-1').textContent = 'Kóstolás';
     document.getElementById('step-num-game').textContent = '2';
     document.getElementById('step-num-2').textContent = gameCfg.enabled ? '3' : '2';
-    document.getElementById('step-label-2').textContent = 'Kreáció';
+    document.getElementById('step-label-2').textContent = 'Sütitervezés';
     document.getElementById('step-num-3').textContent = gameCfg.enabled ? '4' : '3';
     document.getElementById('step-label-3').textContent = 'Oklevél';
     document.getElementById('s1-title').textContent = 'A két doboz kóstolása';
-    document.getElementById('s1-desc').textContent = 'Válasszatok dobozt, és értékeljétek a süteményeket.';
-    document.getElementById('to-next-after-1-btn').textContent = gameCfg.enabled ? 'Tovább a minijátékhoz →' : 'Tovább a saját kreációhoz →';
-    document.getElementById('to-step-2-from-game-btn').textContent = 'Tovább a kreációhoz →';
-    document.getElementById('s2-title').textContent = 'Saját 2027-es Receptúra';
+    document.getElementById('s1-desc').textContent = 'Válasszatok dobozt (Hagyományos vagy Modern), és értékeljétek a süteményeket.';
+    document.getElementById('to-next-after-1-btn').textContent = gameCfg.enabled ? 'Tovább a minijátékhoz →' : 'Tovább a sütitervezéshez →';
+    document.getElementById('to-step-2-from-game-btn').textContent = 'Tovább a sütitervezéshez →';
+    document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
     document.getElementById('secret-label').textContent = '5. Családi összetevő';
     document.getElementById('name-label').textContent = '6. A sütemény elnevezése';
     document.getElementById('to-step-3-btn').textContent = 'Oklevél elkészítése';
     document.getElementById('cert-kicker').textContent = 'KARÁCSONYI SÜTEMÉNYVÁLOGATÁS • 2026';
-    document.getElementById('cert-title').textContent = 'Kóstolói Oklevél & Receptúra';
+    document.getElementById('cert-title').textContent = 'Kóstolói Oklevél & Sütiterv';
     document.getElementById('seal-top').textContent = 'KÉZZEL KÉSZÜLT';
     document.getElementById('seal-mid').textContent = 'VÁLOGATÁS';
   }
@@ -610,9 +609,9 @@ function renderRatingCards() {
   const banner = document.getElementById('box-banner-text');
 
   if (state.activeBox === 'traditional') {
-    banner.textContent = 'Traditional válogatás: klasszikus linzer, mákos-diós-gesztenyés mini bejgli, fűszeres mézeskalács és mini habcsók.';
+    banner.textContent = 'Hagyományos doboz: klasszikus linzer, mákos-diós-gesztenyés mini bejgli, fűszeres mézeskalács és mini habcsók.';
   } else {
-    banner.textContent = 'Deluxe válogatás: zserbó- és sportszeletgolyó, fehér és étcsokis bark, valamint ganache-os thumbprint. Hűtve tárolandó.';
+    banner.textContent = 'Modern doboz: pisztáciás zserbószelet, málnás-fehércsokis sportszeletgolyó, étcsokis bark és kakaós-pisztáciás thumbprint. Hűtve tárolandó.';
   }
 
   const visible = BOX_COOKIES.filter(c => c.box === state.activeBox);
@@ -797,7 +796,6 @@ function renderBuilderControls() {
   mkPills('opt-dough', BUILDER_OPTIONS.doughs, 'dough', true);
   mkPills('opt-icing', BUILDER_OPTIONS.icings, 'icing', true);
   mkPills('opt-topping', BUILDER_OPTIONS.toppings, 'topping', false);
-  mkPills('opt-face', BUILDER_OPTIONS.faces, 'face', false);
 
   document.querySelectorAll('.pill-btn').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -816,97 +814,84 @@ function generateCookieSVG() {
   const doughObj = BUILDER_OPTIONS.doughs.find(d => d.id === state.dough) || BUILDER_OPTIONS.doughs[0];
   const icingObj = BUILDER_OPTIONS.icings.find(i => i.id === state.icing) || BUILDER_OPTIONS.icings[0];
 
-  let basePath = '';
-  let icingPath = '';
+  let baseSvg = '';
+  let toppingCoords = [[100, 74], [80, 96], [120, 96], [96, 120], [114, 82], [76, 114], [122, 116]];
 
-  switch (state.shape) {
-    case 'star':
-      basePath = `<polygon points="100,14 125,68 184,74 139,114 152,172 100,142 48,172 61,114 16,74 75,68" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="5" stroke-linejoin="round" />`;
-      icingPath = `<polygon points="100,32 118,74 164,79 129,109 139,152 100,129 61,152 71,109 36,79 82,74" fill="${icingObj.color}" opacity="0.93" stroke="${icingObj.color}" stroke-width="5" stroke-linejoin="round" />`;
-      break;
-    case 'tree':
-      basePath = `
-        <rect x="84" y="152" width="32" height="28" rx="4" fill="#6e411f" stroke="#472810" stroke-width="4"/>
-        <polygon points="100,16 40,82 70,82 30,130 65,130 25,160 175,160 135,130 170,130 130,82 160,82" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="5" stroke-linejoin="round"/>
-      `;
-      icingPath = `<polygon points="100,30 55,78 78,78 48,122 75,122 46,150 154,150 125,122 152,122 122,78 145,78" fill="${icingObj.color}" opacity="0.9" stroke="${icingObj.color}" stroke-width="4" stroke-linejoin="round"/>`;
-      break;
-    case 'ginger':
-      basePath = `
-        <g fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="5" stroke-linejoin="round">
-          <circle cx="100" cy="48" r="28" />
-          <rect x="42" y="72" width="116" height="28" rx="14" />
-          <rect x="74" y="70" width="52" height="68" rx="16" />
-          <rect x="66" y="122" width="28" height="54" rx="14" />
-          <rect x="106" y="122" width="28" height="54" rx="14" />
-        </g>
-      `;
-      icingPath = `
-        <g fill="none" stroke="${icingObj.color}" stroke-width="4.5" stroke-linecap="round">
-          <path d="M 48 86 Q 55 78 62 86 T 76 86" />
-          <path d="M 124 86 Q 131 78 138 86 T 152 86" />
-          <circle cx="100" cy="96" r="5.5" fill="${icingObj.color}" />
-          <circle cx="100" cy="116" r="5.5" fill="${icingObj.color}" />
-        </g>
-      `;
-      break;
-    case 'heart':
-      basePath = `<path d="M100,170 C100,170 22,120 22,66 C22,36 48,20 72,20 C88,20 100,32 100,44 C100,32 112,20 128,20 C152,20 178,36 178,66 C178,120 100,170 100,170 Z" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="5" stroke-linejoin="round"/>`;
-      icingPath = `<path d="M100,152 C100,152 38,110 38,68 C38,45 56,34 74,34 C87,34 100,44 100,54 C100,44 113,34 126,34 C144,34 162,45 162,68 C162,110 100,152 100,152 Z" fill="${icingObj.color}" opacity="0.92"/>`;
-      break;
-    default:
-      basePath = `<circle cx="100" cy="100" r="76" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="6" />`;
-      icingPath = `<circle cx="100" cy="100" r="58" fill="${icingObj.color}" opacity="0.93" />`;
-      break;
+  if (state.shape === 'golyo') {
+    // Realistic & cute truffle ball in a festive mini paper cup
+    baseSvg = `
+      <polygon points="44,118 156,118 140,174 60,174" fill="#7a1726" stroke="#4f0d17" stroke-width="4"/>
+      <path d="M 68 118 L 76 174 M 92 118 L 96 174 M 116 118 L 112 174 M 136 118 L 128 174" stroke="#570f1a" stroke-width="2.5"/>
+      <circle cx="100" cy="96" r="56" fill="${icingObj.color}" stroke="${doughObj.border}" stroke-width="4"/>
+      <path d="M 62 72 Q 78 48 108 50" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.32"/>
+      <!-- Little bite peek showing dough color inside? No, sleek whole truffle + drizzle -->
+      <path d="M 52 94 Q 100 78 148 96" fill="none" stroke="${doughObj.color}" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    `;
+    toppingCoords = [[86, 60], [104, 58], [116, 68], [94, 74], [108, 76], [78, 72]];
+  } else if (state.shape === 'szelet') {
+    // Realistic & cute layered slice (Zserbó / cake bar style)
+    baseSvg = `
+      <!-- Top glaze -->
+      <polygon points="28,68 88,40 176,60 116,92" fill="${icingObj.color}" stroke="${doughObj.border}" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- Front layered face -->
+      <polygon points="28,68 116,92 116,162 28,138" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="3.5" stroke-linejoin="round"/>
+      <polygon points="28,90 116,114 116,124 28,100" fill="${icingObj.color}" opacity="0.88"/>
+      <polygon points="28,112 116,136 116,146 28,122" fill="${icingObj.color}" opacity="0.72"/>
+      <!-- Side layered face -->
+      <polygon points="116,92 176,60 176,130 116,162" fill="${doughObj.border}" stroke="${doughObj.border}" stroke-width="3.5" stroke-linejoin="round"/>
+      <polygon points="116,114 176,82 176,92 116,124" fill="${icingObj.color}" opacity="0.78"/>
+      <polygon points="116,136 176,104 176,114 116,146" fill="${icingObj.color}" opacity="0.62"/>
+    `;
+    toppingCoords = [[86, 62], [110, 68], [132, 60], [98, 74], [120, 76], [74, 68]];
+  } else if (state.shape === 'kosarka') {
+    // Realistic & cute filled thumbprint / tartlet cookie
+    baseSvg = `
+      <circle cx="100" cy="106" r="72" fill="${doughObj.border}"/>
+      <circle cx="100" cy="100" r="70" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="4.5"/>
+      <circle cx="100" cy="100" r="58" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 7" opacity="0.3"/>
+      <circle cx="100" cy="100" r="42" fill="${icingObj.color}" stroke="${doughObj.border}" stroke-width="3"/>
+      <path d="M 76 86 Q 88 70 112 74" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+    `;
+    toppingCoords = [[88, 92], [112, 94], [100, 108], [92, 114], [108, 84], [100, 96]];
+  } else if (state.shape === 'csillag') {
+    // Cute classic Christmas star cookie
+    baseSvg = `
+      <polygon points="100,18 124,70 180,76 138,114 150,170 100,142 50,170 62,114 20,76 76,70" fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="5" stroke-linejoin="round" />
+      <polygon points="100,36 117,75 160,80 128,108 137,149 100,128 63,149 72,108 40,80 83,75" fill="${icingObj.color}" opacity="0.92" stroke="${icingObj.color}" stroke-width="4" stroke-linejoin="round" />
+    `;
+  } else {
+    // 'keksz': Scalloped Linzer / Artisan cookie
+    baseSvg = `
+      <circle cx="100" cy="105" r="74" fill="${doughObj.border}"/>
+      <g fill="${doughObj.color}" stroke="${doughObj.border}" stroke-width="3.5">
+        <circle cx="100" cy="34" r="20"/><circle cx="146" cy="52" r="20"/>
+        <circle cx="166" cy="98" r="20"/><circle cx="148" cy="144" r="20"/>
+        <circle cx="102" cy="164" r="20"/><circle cx="54" cy="146" r="20"/>
+        <circle cx="34" cy="100" r="20"/><circle cx="52" cy="52" r="20"/>
+        <circle cx="100" cy="100" r="66" stroke="none"/>
+      </g>
+      <circle cx="100" cy="100" r="40" fill="${icingObj.color}" stroke="${doughObj.border}" stroke-width="2.5"/>
+    `;
+    toppingCoords = [[86, 90], [114, 92], [100, 110], [92, 116], [108, 84], [100, 98]];
   }
 
-  if (state.icing === 'none') icingPath = '';
-
-  const coords = [[100, 68], [76, 92], [124, 92], [95, 124], [116, 76], [72, 118], [128, 118], [100, 134]];
   let toppingsSvg = '';
-
-  if (state.topping === 'sprinkles') {
-    const colors = ['#e63946', '#2a9d8f', '#f4a261', '#ffd166', '#4cc9f0'];
-    toppingsSvg = coords.map((c, i) => `<rect x="${c[0]-7}" y="${c[1]-3}" width="14" height="6" rx="3" fill="${colors[i % colors.length]}" transform="rotate(${(i*37)%180} ${c[0]} ${c[1]})" />`).join('');
+  if (state.topping === 'pistachio_bits') {
+    toppingsSvg = toppingCoords.map((c, i) => `<ellipse cx="${c[0]}" cy="${c[1]}" rx="7" ry="4" fill="${i%2===0 ? '#82ad51' : '#9bc46a'}" stroke="#547332" stroke-width="1" transform="rotate(${(i*35)%180} ${c[0]} ${c[1]})"/>`).join('');
+  } else if (state.topping === 'freezeberry') {
+    toppingsSvg = toppingCoords.map((c, i) => `<circle cx="${c[0]}" cy="${c[1]}" r="${i%2===0 ? 6.5 : 5}" fill="${i%2===0 ? '#c71c47' : '#e63963'}"/>`).join('');
+  } else if (state.topping === 'almond_bits') {
+    toppingsSvg = toppingCoords.map((c, i) => `<ellipse cx="${c[0]}" cy="${c[1]}" rx="8" ry="4.5" fill="#d49a5e" stroke="#8a5727" stroke-width="1.2" transform="rotate(${(i*42)%180} ${c[0]} ${c[1]})"/>`).join('');
   } else if (state.topping === 'golddust') {
-    toppingsSvg = coords.map((c, i) => {
+    toppingsSvg = toppingCoords.map((c, i) => {
       const sz = i % 2 === 0 ? 7 : 5;
       return `<polygon points="${c[0]},${c[1]-sz} ${c[0]+2},${c[1]-2} ${c[0]+sz},${c[1]} ${c[0]+2},${c[1]+2} ${c[0]},${c[1]+sz} ${c[0]-2},${c[1]+2} ${c[0]-sz},${c[1]} ${c[0]-2},${c[1]-2}" fill="#e6c15c" stroke="#9e761e" stroke-width="0.7"/>`;
     }).join('');
   } else if (state.topping === 'chocodrops') {
-    toppingsSvg = coords.map(c => `<circle cx="${c[0]}" cy="${c[1]}" r="6.5" fill="#2d140a" /><circle cx="${c[0]-2}" cy="${c[1]-2}" r="2" fill="#6b3e26" />`).join('');
-  } else if (state.topping === 'marshmallows') {
-    toppingsSvg = coords.map((c, i) => `<rect x="${c[0]-7}" y="${c[1]-6}" width="14" height="12" rx="4" fill="${i % 2 === 0 ? '#fff' : '#ffe3ed'}" stroke="#d9b8c4" stroke-width="1.5"/>`).join('');
-  } else if (state.topping === 'freezeberry') {
-    toppingsSvg = coords.map(c => `<circle cx="${c[0]}" cy="${c[1]}" r="5.5" fill="#c71c47" /><circle cx="${c[0]+2.5}" cy="${c[1]-2}" r="3" fill="#eb4971" />`).join('');
+    toppingsSvg = toppingCoords.map(c => `<circle cx="${c[0]}" cy="${c[1]}" r="6" fill="#2d140a"/><circle cx="${c[0]-2}" cy="${c[1]-2}" r="1.8" fill="#6b3e26"/>`).join('');
   }
 
-  let faceSvg = '';
-  const fy = state.shape === 'ginger' ? 48 : 98;
-  if (state.mode === 'gyerek' && state.face !== 'none') {
-    if (state.face === 'smile') {
-      faceSvg = `
-        <circle cx="86" cy="${fy-4}" r="5.5" fill="#241015"/><circle cx="114" cy="${fy-4}" r="5.5" fill="#241015"/>
-        <circle cx="84" cy="${fy-6}" r="2" fill="#fff"/><circle cx="112" cy="${fy-6}" r="2" fill="#fff"/>
-        <circle cx="77" cy="${fy+5}" r="4.5" fill="#ff7aa2" opacity="0.65"/><circle cx="123" cy="${fy+5}" r="4.5" fill="#ff7aa2" opacity="0.65"/>
-        <path d="M 88 ${fy+7} Q 100 ${fy+19} 112 ${fy+7}" fill="none" stroke="#241015" stroke-width="4" stroke-linecap="round"/>
-      `;
-    } else if (state.face === 'star_eyes') {
-      faceSvg = `
-        <text x="77" y="${fy+2}" font-size="16">⭐</text><text x="106" y="${fy+2}" font-size="16">⭐</text>
-        <path d="M 88 ${fy+10} Q 100 ${fy+22} 112 ${fy+10}" fill="none" stroke="#241015" stroke-width="4" stroke-linecap="round"/>
-      `;
-    } else if (state.face === 'wink') {
-      faceSvg = `
-        <circle cx="86" cy="${fy-4}" r="5.5" fill="#241015"/><circle cx="84" cy="${fy-6}" r="2" fill="#fff"/>
-        <path d="M 107 ${fy-4} Q 114 ${fy-10} 121 ${fy-4}" fill="none" stroke="#241015" stroke-width="3.5" stroke-linecap="round"/>
-        <path d="M 88 ${fy+7} Q 100 ${fy+18} 112 ${fy+7}" fill="none" stroke="#241015" stroke-width="4" stroke-linecap="round"/>
-        <path d="M 97 ${fy+13} Q 102 ${fy+23} 107 ${fy+12}" fill="#e63946"/>
-      `;
-    }
-  }
-
-  return `<svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">${basePath}${icingPath}${toppingsSvg}${faceSvg}</svg>`;
+  return `<svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">${baseSvg}${toppingsSvg}</svg>`;
 }
 
 function updateLiveCookiePreview() {
@@ -957,8 +942,8 @@ function populateCertificate() {
   const delText = bestDel.rating > 0 ? `${bestDel.name} (${bestDel.rating}★)` : 'Még kóstolás alatt';
 
   document.getElementById('cert-jury-winner').innerHTML = `
-    Traditional kedvenc: <strong>${tradText}</strong><br/>
-    Deluxe kedvenc: <strong>${delText}</strong>
+    Hagyományos kedvenc: <strong>${tradText}</strong><br/>
+    Modern kedvenc: <strong>${delText}</strong>
   `;
 
   const ratedCookies = BOX_COOKIES.filter(c => c.rating > 0);

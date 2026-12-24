@@ -13,7 +13,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <!-- Confetti (for Kids & celebration) -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=7" />
 </head>
 <body class="mode-classic">
   <!-- Snowfall (subtle in classic, playful in kids, hidden in senior) -->
@@ -43,17 +43,17 @@
         Szeretettel készítettem nektek ezt a két süteményes dobozt. Alább láthatjátok, melyik süti micsoda — ha valamelyik nagyon ízlett, nyugodtan jelöljétek be!
       </p>
       <div class="senior-notice">
-        <strong>Fontos tárolási tipp:</strong> A <strong>Deluxe dobozt</strong> (golyók, csokik, krémes keksz) érdemes <strong>hűtőben</strong> tartani. A Traditional doboz szobahőmérsékleten is tökéletes.
+        <strong>Fontos tárolási tipp:</strong> A <strong>Modern dobozt</strong> (krémes keksz, golyók, csoki, szelet) érdemes <strong>hűtőben</strong> tartani. A Hagyományos doboz szobahőmérsékleten is tökéletes.
       </div>
     </header>
 
     <section class="senior-box-section">
-      <h2 class="senior-box-heading">Traditional Doboz</h2>
+      <h2 class="senior-box-heading">Hagyományos Doboz</h2>
       <div id="senior-list-traditional" class="senior-cookie-list"></div>
     </section>
 
     <section class="senior-box-section">
-      <h2 class="senior-box-heading">Deluxe Doboz <span>(hűtve tárolandó)</span></h2>
+      <h2 class="senior-box-heading">Modern Doboz <span>(hűtve tárolandó)</span></h2>
       <div id="senior-list-deluxe" class="senior-cookie-list"></div>
     </section>
 
@@ -79,7 +79,7 @@
       <div class="badge" id="hero-badge">ÜNNEPI SÜTEMÉNYVÁLOGATÁS • 2026</div>
       <h1 id="hero-title">Boldog Karácsonyt,<br><span class="highlight-family" id="family-name-display">Kovács</span> Család</h1>
       <p class="subtitle" id="hero-subtitle">
-        Két kézzel készült válogatás — Traditional és Deluxe — vár rátok. Kóstoljátok végig a süteményeket, értékeljétek a kedvenceiteket, majd tervezzétek meg saját 2027-es receptúrátokat.
+        Két kézzel készült válogatás — Hagyományos és Modern doboz — vár rátok. Kóstoljátok végig a süteményeket, pontozzátok őket, majd tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!
       </p>
 
       <!-- Collapsible Allergen & Storage Info -->
@@ -91,8 +91,8 @@
       <div id="box-info-panel" class="info-panel hidden">
         <div class="info-col">
           <h4>Tárolási javaslat</h4>
-          <p><strong>Deluxe doboz:</strong> a csokiganache és a tejes sportszeletgolyó miatt <strong>hűtőben tárolandó</strong>.<br>
-          <strong>Traditional doboz:</strong> zárt dobozban, hűvös, száraz helyen (a habcsók érzékeny a párára).</p>
+          <p><strong>Modern doboz:</strong> a csokiganache és a tejes sportszeletgolyó miatt <strong>hűtőben tárolandó</strong>.<br>
+          <strong>Hagyományos doboz:</strong> zárt dobozban, hűvös, száraz helyen (a habcsók érzékeny a párára).</p>
         </div>
         <div class="info-col">
           <h4>Allergének</h4>
@@ -134,12 +134,12 @@
       <!-- Segmented Box Tabs -->
       <div class="box-tabs">
         <button type="button" class="box-tab active" data-box="traditional">
-          <span class="tab-title">Traditional</span>
-          <span class="tab-sub">Klasszikus válogatás</span>
+          <span class="tab-title">Hagyományos</span>
+          <span class="tab-sub">Klasszikus doboz</span>
         </button>
         <button type="button" class="box-tab" data-box="deluxe">
-          <span class="tab-title">Deluxe</span>
-          <span class="tab-sub">Csokoládés válogatás</span>
+          <span class="tab-title">Modern</span>
+          <span class="tab-sub">Csokis-különleges doboz</span>
         </button>
       </div>
 
@@ -197,14 +197,14 @@
     <!-- STEP 2: COOKIE CREATOR -->
     <section id="step-2" class="step-section">
       <div class="section-intro">
-        <h2 id="s2-title">Saját 2027-es Receptúra</h2>
-        <p id="s2-desc">Állítsátok össze a <strong class="family-inline">Kovács</strong> család egyedi ünnepi süteményét.</p>
+        <h2 id="s2-title">Sütitervezés — Jövőre az egyik bekerül a csomagba!</h2>
+        <p id="s2-desc">Tervezzétek meg a <strong class="family-inline">Kovács</strong> család saját sütijét! A családok tervei közül jövő karácsonyra az egyik valóban belekerül a dobozba.</p>
       </div>
 
       <div class="builder-layout">
         <!-- Sticky compact preview on mobile -->
         <div class="preview-card">
-          <div class="preview-badge" id="preview-badge-text">Látványterv</div>
+          <div class="preview-badge" id="preview-badge-text">Sütiterv előnézet</div>
           <div class="cookie-stage" id="live-cookie-stage"></div>
           <div class="cookie-name-preview" id="live-cookie-title"></div>
           <div class="cookie-specs-preview" id="live-cookie-specs"></div>
@@ -212,29 +212,23 @@
 
         <div class="controls-card">
           <div class="control-group">
-            <label class="control-label">1. Forma</label>
+            <label class="control-label">1. Süti típusa / alakja</label>
             <div class="options-pills" id="opt-shape"></div>
           </div>
 
           <div class="control-group">
-            <label class="control-label">2. Tészta / Alap</label>
+            <label class="control-label">2. Tészta / Alap íze</label>
             <div class="options-pills" id="opt-dough"></div>
           </div>
 
           <div class="control-group">
-            <label class="control-label">3. Bevonat / Máz</label>
+            <label class="control-label">3. Bevonat / Töltelék</label>
             <div class="options-pills" id="opt-icing"></div>
           </div>
 
           <div class="control-group">
-            <label class="control-label">4. Díszítés</label>
+            <label class="control-label">4. Szórás / Díszítés a tetejére</label>
             <div class="options-pills" id="opt-topping"></div>
-          </div>
-
-          <!-- Kids-only Face & Hat -->
-          <div class="control-group kids-only-block" id="group-face">
-            <label class="control-label">5. Cuki arc a sütire! 🤪</label>
-            <div class="options-pills" id="opt-face"></div>
           </div>
 
           <div class="control-group">
@@ -243,7 +237,7 @@
               <option value="Ünnepi nyugalom és egy csésze forró tea">Ünnepi nyugalom és egy csésze forró tea</option>
               <option value="Egy csipetnyi a család kedvenc idei emlékeiből">Egy csipetnyi a család kedvenc idei emlékeiből</option>
               <option value="Bőkezű adag közös nevetés a karácsonyfa mellett">Bőkezű adag közös nevetés a karácsonyfa mellett</option>
-              <option value="Titkos manópor és extra csillogás">Titkos manópor és extra csillogás</option>
+              <option value="Titkos fűszer és extra karácsonyi hangulat">Titkos fűszer és extra karácsonyi hangulat</option>
               <option value="custom">Saját megfogalmazás...</option>
             </select>
             <input type="text" id="secret-custom-input" class="custom-input hidden" placeholder="Írjátok be a saját összetevőtöket..." />
@@ -296,7 +290,7 @@
                 <h2 class="cert-title" id="cert-title">Kóstolói Oklevél &amp; Receptúra</h2>
                 <p class="cert-subtitle">Kiállítva a</p>
                 <div class="cert-family-name" id="cert-family">Kovács Család</div>
-                <p class="cert-desc" id="cert-desc">részére a 2026-os Traditional és Deluxe karácsonyi válogatás zsűrizéséért, valamint saját ünnepi receptúrájuk megalkotásáért.</p>
+                <p class="cert-desc" id="cert-desc">részére a 2026-os Hagyományos és Modern karácsonyi dobozok zsűrizéséért, valamint saját ünnepi sütitervük megalkotásáért.</p>
               </div>
 
               <div class="cert-main-grid">
@@ -340,7 +334,7 @@
               </div>
 
               <div class="cert-voucher" id="cert-voucher">
-                Küldjétek át ezt az oklevelet, és jövő karácsonykor esélyetek van rá, hogy a saját receptúrátok is bekerüljön a dobozba.
+                Sütitervezés: küldjétek át ezt az oklevelet — a családok tervei közül jövő karácsonyra az egyik valóban bekerül a csomagba!
               </div>
             </div>
           </div>
@@ -353,6 +347,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
