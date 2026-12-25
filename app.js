@@ -367,12 +367,6 @@ const BUILDER_OPTIONS = {
   ]
 };
 
-const GAME_DIFFICULTIES = {
-  lassu: { label: 'Lassú', spawnMs: 760, baseSpeed: 1.7, randSpeed: 1.0 },
-  kozepes: { label: 'Közepes', spawnMs: 540, baseSpeed: 2.9, randSpeed: 1.8 },
-  gyors: { label: 'Gyors', spawnMs: 360, baseSpeed: 4.5, randSpeed: 2.6 }
-};
-
 const state = {
   familyName: 'Kovács',
   mode: 'classic', // 'classic' | 'senior' | 'gyerek'
@@ -383,52 +377,8 @@ const state = {
   topping: 'pistachio_bits',
   dietary: [],
   secret: 'Ünnepi nyugalom és egy csésze forró tea',
-  customCookieName: 'A Kovács Család Ünnepi Válogatása',
-  gameDifficulty: 'kozepes',
-  gameBestScore: 0,
-  gameBestDiff: 'Közepes'
+  customCookieName: 'A Kovács Család Ünnepi Válogatása'
 };
-
-function getGameConfig() {
-  const fn = state.familyName.toLowerCase();
-  if (fn.includes('járó') || fn.includes('kis-szalai') || fn.includes('móni')) {
-    return {
-      enabled: true,
-      bonusDogs: ['tacsko1', 'tacsko2'],
-      title: 'Karácsonyi Süti- & Tacskó-Kapó',
-      desc: 'Koppints a hulló sütikre (+1 pont), a 2 tacskó pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
-      icon: '🐾🍪'
-    };
-  }
-  if (fn.includes('puklér') || fn.includes('apa') || fn.includes('apuká')) {
-    return {
-      enabled: true,
-      bonusDogs: ['bichon', 'azsiai_kutya'],
-      title: 'Karácsonyi Süti- & Kutyus-Kapó',
-      desc: 'Koppints a hulló sütikre (+1 pont), a Bichon és a nagy ázsiai kutyus pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
-      icon: '🐾🍪'
-    };
-  }
-  if (fn === 'családom' || fn.includes('otthon') || fn.includes('anya')) {
-    return {
-      enabled: true,
-      bonusDogs: ['csivi_foltos', 'csivi_zsemle'],
-      title: 'Karácsonyi Süti- & Csivi-Kapó',
-      desc: 'Koppints a hulló sütikre (+1 pont), a két kis csivi (foltos és zsemle) pedig +3 EXTRA pontot ér! A brokkolira ne nyomj! 🥦',
-      icon: '🐾🍪'
-    };
-  }
-  if (state.mode === 'gyerek') {
-    return {
-      enabled: true,
-      bonusDogs: [],
-      title: '🎮 Manó Süti-Kapó Játék!',
-      desc: 'Válassz sebességet (Lassú / Közepes / Gyors), és koppints a hulló sütikre! A brokkolira ne nyomj! 🥦',
-      icon: '🎅🍪'
-    };
-  }
-  return { enabled: false, bonusDogs: [], title: '', desc: '', icon: '🍪' };
-}
 
 // ==========================================================
 // 3. INITIALIZATION & MODE SWITCHING
@@ -508,28 +458,18 @@ function applyMode(mode) {
   seniorView.classList.add('hidden');
   standardView.classList.remove('hidden');
 
-  const gameCfg = getGameConfig();
-  document.body.classList.toggle('has-game', gameCfg.enabled);
-  if (gameCfg.enabled) {
-    document.getElementById('game-section-title').textContent = gameCfg.title;
-    document.getElementById('game-section-desc').textContent = gameCfg.desc;
-    document.getElementById('game-overlay-icon').textContent = gameCfg.icon;
-  }
-
   if (mode === 'gyerek') {
-    document.getElementById('hero-badge').textContent = '🎅 MANÓ SÜTIMŰHELY & JÁTÉK • 2026';
+    document.getElementById('hero-badge').textContent = '🎅 KARÁCSONYI SÜTIMŰHELY • 2026';
     document.getElementById('hero-title').innerHTML = `Sziasztok,<br>${formatFamilyHeading(state.familyName)}! 🎄`;
-    document.getElementById('hero-subtitle').textContent = 'Két süteményes doboz (Hagyományos és Modern) érkezett! Kóstoljátok meg őket, játsszatok a Süti-Kapóval, és tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!';
+    document.getElementById('hero-subtitle').textContent = 'Két süteményes doboz (Hagyományos és Modern) érkezett! Kóstoljátok meg őket, adjatok csillagokat, és tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!';
     document.getElementById('step-label-1').textContent = 'Kóstoló';
-    document.getElementById('step-num-game').textContent = '🎮';
-    document.getElementById('step-num-2').textContent = '3';
+    document.getElementById('step-num-2').textContent = '2';
     document.getElementById('step-label-2').textContent = 'Sütitervező';
-    document.getElementById('step-num-3').textContent = '4';
+    document.getElementById('step-num-3').textContent = '3';
     document.getElementById('step-label-3').textContent = 'Oklevél';
     document.getElementById('s1-title').textContent = '1. Süti-Kóstoló! 🍪⭐';
     document.getElementById('s1-desc').textContent = 'Kóstoljátok meg a Hagyományos és a Modern dobozt, és adjatok csillagokat!';
-    document.getElementById('to-next-after-1-btn').textContent = 'Irány a Süti-Kapó Játék! 🎮';
-    document.getElementById('to-step-2-from-game-btn').textContent = 'Sütitervező! 🍪';
+    document.getElementById('to-next-after-1-btn').textContent = 'Tovább a Sütitervezőbe! 🍪';
     document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
     document.getElementById('secret-label').textContent = '6. Családi összetevő ✨';
     document.getElementById('name-label').textContent = '7. Mi legyen a sütitek neve?';
@@ -544,15 +484,13 @@ function applyMode(mode) {
     document.getElementById('hero-title').innerHTML = `Boldog Karácsonyt,<br>${formatFamilyHeading(state.familyName)}`;
     document.getElementById('hero-subtitle').textContent = 'Két kézzel készült válogatás — Hagyományos és Modern doboz — vár rátok. Kóstoljátok végig a süteményeket, pontozzátok őket, majd tervezzetek egy új sütit — jövőre az egyik bekerül a csomagba!';
     document.getElementById('step-label-1').textContent = 'Kóstolás';
-    document.getElementById('step-num-game').textContent = '2';
-    document.getElementById('step-num-2').textContent = gameCfg.enabled ? '3' : '2';
+    document.getElementById('step-num-2').textContent = '2';
     document.getElementById('step-label-2').textContent = 'Sütitervezés';
-    document.getElementById('step-num-3').textContent = gameCfg.enabled ? '4' : '3';
+    document.getElementById('step-num-3').textContent = '3';
     document.getElementById('step-label-3').textContent = 'Oklevél';
     document.getElementById('s1-title').textContent = 'A két doboz kóstolása';
     document.getElementById('s1-desc').textContent = 'Válasszatok dobozt (Hagyományos vagy Modern), és értékeljétek a süteményeket.';
-    document.getElementById('to-next-after-1-btn').textContent = gameCfg.enabled ? 'Tovább a minijátékhoz →' : 'Tovább a sütitervezéshez →';
-    document.getElementById('to-step-2-from-game-btn').textContent = 'Tovább a sütitervezéshez →';
+    document.getElementById('to-next-after-1-btn').textContent = 'Tovább a sütitervezéshez →';
     document.getElementById('s2-title').textContent = 'Sütitervezés — Jövőre az egyik bekerül a csomagba!';
     document.getElementById('secret-label').textContent = '6. Családi összetevő';
     document.getElementById('name-label').textContent = '7. A sütemény elnevezése';
@@ -944,14 +882,6 @@ function populateCertificate() {
   document.getElementById('cert-svg-container').innerHTML = generateCookieSVG();
   document.getElementById('cert-cookie-name').textContent = `„${state.customCookieName}”`;
 
-  const gameBadge = document.getElementById('cert-game-badge');
-  if (getGameConfig().enabled && state.gameBestScore > 0) {
-    gameBadge.textContent = `Játék Rekord: ${state.gameBestScore} pont (${state.gameBestDiff})`;
-    gameBadge.classList.remove('hidden');
-  } else {
-    gameBadge.classList.add('hidden');
-  }
-
   const s = BUILDER_OPTIONS.shapes.find(x => x.id === state.shape)?.label;
   const d = BUILDER_OPTIONS.doughs.find(x => x.id === state.dough)?.label;
   const i = BUILDER_OPTIONS.icings.find(x => x.id === state.icing)?.label;
@@ -1037,7 +967,6 @@ async function exportCertificate(type) {
 // ==========================================================
 
 function goToStep(stepKey) {
-  stopKidsGame(false);
   document.querySelectorAll('.step-section').forEach(sec => sec.classList.remove('active'));
   document.getElementById(`step-${stepKey}`).classList.add('active');
 
@@ -1085,24 +1014,10 @@ function bindEvents() {
     st.addEventListener('click', () => goToStep(st.dataset.step));
   });
 
-  document.getElementById('to-next-after-1-btn').addEventListener('click', () => {
-    goToStep(getGameConfig().enabled ? 'game' : '2');
-  });
-  document.getElementById('back-from-game-btn').addEventListener('click', () => goToStep('1'));
-  document.getElementById('to-step-2-from-game-btn').addEventListener('click', () => goToStep('2'));
-  document.getElementById('back-to-1-btn').addEventListener('click', () => goToStep(getGameConfig().enabled ? 'game' : '1'));
+  document.getElementById('to-next-after-1-btn').addEventListener('click', () => goToStep('2'));
+  document.getElementById('back-to-1-btn').addEventListener('click', () => goToStep('1'));
   document.getElementById('to-step-3-btn').addEventListener('click', () => goToStep('3'));
   document.getElementById('back-to-2-btn').addEventListener('click', () => goToStep('2'));
-
-  // Game difficulty buttons & start
-  document.querySelectorAll('.diff-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.diff-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      state.gameDifficulty = btn.dataset.diff;
-    });
-  });
-  document.getElementById('start-game-btn').addEventListener('click', startKidsGame);
 
   // Secret ingredient & cookie name
   const secretSelect = document.getElementById('secret-select');

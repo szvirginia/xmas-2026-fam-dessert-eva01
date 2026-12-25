@@ -13,7 +13,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <!-- Confetti (for Kids & celebration) -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body class="mode-classic">
   <!-- Snowfall (subtle in classic, playful in kids, hidden in senior) -->
@@ -107,14 +107,9 @@
           <span class="step-txt" id="step-label-1">Kóstolás</span>
         </button>
         <div class="step-line"></div>
-        <button type="button" class="step game-step-flex" data-step="game" id="step-btn-game">
-          <span class="step-num" id="step-num-game">2</span>
-          <span class="step-txt">Játék</span>
-        </button>
-        <div class="step-line game-step-line"></div>
         <button type="button" class="step" data-step="2">
           <span class="step-num" id="step-num-2">2</span>
-          <span class="step-txt" id="step-label-2">Kreáció</span>
+          <span class="step-txt" id="step-label-2">Sütitervezés</span>
         </button>
         <div class="step-line"></div>
         <button type="button" class="step" data-step="3">
@@ -154,43 +149,8 @@
 
       <div class="actions-row">
         <button class="btn btn-primary btn-full" id="to-next-after-1-btn" type="button">
-          Tovább a saját kreációhoz
+          Tovább a sütitervezéshez →
         </button>
-      </div>
-    </section>
-
-    <!-- MINI-GAME STEP (Kids, Móniék, Apaék) -->
-    <section id="step-game" class="step-section">
-      <div class="section-intro">
-        <h2 id="game-section-title">Süti-Kapó Minijáték</h2>
-        <p id="game-section-desc">Koppints a hulló sütikre, mielőtt leesnek! A brokkolira ne nyomj! 🥦</p>
-      </div>
-
-      <div class="game-card">
-        <div class="game-difficulty-row" id="game-difficulty-row">
-          <button type="button" class="diff-btn" data-diff="lassu">Lassú</button>
-          <button type="button" class="diff-btn active" data-diff="kozepes">Közepes</button>
-          <button type="button" class="diff-btn" data-diff="gyors">Gyors</button>
-        </div>
-
-        <div class="game-hud">
-          <div class="hud-pill">Pont: <strong id="game-score">0</strong></div>
-          <div class="hud-pill">Idő: <strong id="game-time">20</strong> mp</div>
-        </div>
-
-        <div class="game-arena" id="game-arena">
-          <div class="game-overlay" id="game-overlay">
-            <div class="game-overlay-emoji" id="game-overlay-icon">🍪</div>
-            <h3 id="game-overlay-title">Készen álltok?</h3>
-            <p id="game-overlay-desc">Válassz sebességet fenn, és kapj el minél több sütit 20 másodperc alatt!</p>
-            <button type="button" class="btn btn-gold" id="start-game-btn">Játék indítása</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="actions-row split">
-        <button class="btn btn-ghost" id="back-from-game-btn" type="button">← Vissza</button>
-        <button class="btn btn-primary" id="to-step-2-from-game-btn" type="button">Tovább a kreációhoz →</button>
       </div>
     </section>
 
@@ -302,7 +262,6 @@
                 <div class="cert-cookie-box">
                   <div class="cert-svg-holder" id="cert-svg-container"></div>
                   <div class="cert-cookie-title" id="cert-cookie-name"></div>
-                  <div class="cert-game-badge hidden" id="cert-game-badge"></div>
                 </div>
 
                 <div class="cert-details-box">
@@ -352,6 +311,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
